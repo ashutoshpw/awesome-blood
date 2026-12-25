@@ -6,6 +6,8 @@
   "scripts": {
     "build": "bun scripts/build.ts",
     "validate": "bun scripts/validate.ts",
+    "export": "bun scripts/export.ts",
+    "refresh": "bun scripts/refresh.ts",
     "check": "bun test scripts && bun scripts/validate.ts && bun scripts/build.ts --check"
   }
 }

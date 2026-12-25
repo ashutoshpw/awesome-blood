@@ -52,3 +52,15 @@ You need [Bun](https://bun.sh). There is nothing to install.
 | `risk_notes` | What a reader should know first, such as missing features. |
 
 Write descriptions in your own words. Don't copy them from the project or from another list.
+
+## The site
+
+The site in `web/` is a static Next.js app built from the same data. To run it, use Node 24 or newer and Bun:
+
+```sh
+cd web
+bun install
+bun run dev
+```
+
+`bun run build` writes the whole site to `web/out`. Share images and the sitemap use `https://awesome-blood.ashutosh.pw`; set `SITE_URL` to change that.
