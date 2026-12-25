@@ -66,9 +66,11 @@ jobs:
         if: steps.token.outputs.found == 'true'
         with:
           vercel_token: ${{ secrets.VERCEL_TOKEN }}
-          vercel_org_id: team_M1i3qUTW4i3A6mETy54E1Fy8
+          vercel_org_id: team_XlKdoQLCLOaHFIGh0cZ5SJuv
           vercel_project_id: prj_TubjtpOqbtCkVJQewVlvsGAqz5iY
           vercel_project_name: awesome-blood
+          # This version works with a token that is limited to this one project; 54.6.1, the default, does not.
+          vercel_cli_version: "69.10.0"
           package_manager: bun
           node_version: "24"
           install_command: bun install --cwd web --frozen-lockfile
