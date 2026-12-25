@@ -12,7 +12,7 @@ concurrency: refresh
 
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,7 +22,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Save what changed
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
         run: |
           git diff --quiet -- data/activity.json && exit 0
           git config user.name "github-actions[bot]"
