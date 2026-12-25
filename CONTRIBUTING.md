@@ -37,7 +37,7 @@ You need [Bun](https://bun.sh). There is nothing to install.
 | `tier` | `listed`, `best`, or `watch` for a promising project that isn't shown yet. |
 | `description` | What it does, in one plain sentence of up to 160 characters. |
 | `best_for` | Who it helps, and with what. |
-| `platforms` | Any of `linux`, `macos`, `windows`, `web`, `ios`, `android`, `playdate`, joined with `;`. |
+| `platforms` | Where the project says it runs or tests it. Any of `linux`, `macos`, `windows`, `web`, `ios`, `android`, `playdate`, joined with `;`. |
 | `get_it` | `download`, `package`, `browser` or `build`. |
 | `install` | One command to copy, if there is one. Never a download piped into a shell. |
 | `url` | The repository. |
