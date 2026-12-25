@@ -1,0 +1,75 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "web/**"
+      - "data/**"
+      - "scripts/**"
+      - "vercel.json"
+      - ".github/workflows/deploy.yml"
+  pull_request:
+    paths:
+      - "web/**"
+      - "data/**"
+      - "scripts/**"
+      - "vercel.json"
+      - ".github/workflows/deploy.yml"
+  # The weekly refresh pushes with GitHub's own token, which starts no push workflows.
+  workflow_run:
+    workflows:
+      - Refresh activity
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: deploy-${{ github.event.pull_request.number || 'production' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  vercel:
+    name: Vercel
+    # Forks can't read the token, and only main goes to production.
+    if: >-
+      (github.event_name == 'push') ||
+      (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Look for the Vercel token
+        id: token
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          if [ -n "$VERCEL_TOKEN" ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Nothing was deployed: the VERCEL_TOKEN secret is missing from this repository."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.token.outputs.found == 'true'
+        with:
+          ref: ${{ github.event_name != 'pull_request' && 'main' || '' }}
+
+      # Runs from the repository root, because the site is built from data/ and scripts/ too.
+      - uses: W3Dev/vercel-deploy@main
+        if: steps.token.outputs.found == 'true'
+        with:
+          vercel_token: ${{ secrets.VERCEL_TOKEN }}
+          vercel_org_id: team_M1i3qUTW4i3A6mETy54E1Fy8
+          vercel_project_id: prj_TubjtpOqbtCkVJQewVlvsGAqz5iY
+          vercel_project_name: awesome-blood
+          package_manager: bun
+          node_version: "24"
+          install_command: bun install --cwd web --frozen-lockfile
+          environment: ${{ github.event_name == 'pull_request' && 'preview' || 'production' }}

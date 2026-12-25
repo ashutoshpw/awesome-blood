@@ -64,3 +64,9 @@ bun run dev
 ```
 
 `bun run build` writes the whole site to `web/out`. Share images and the sitemap use `https://awesome-blood.ashutosh.pw`; set `SITE_URL` to change that.
+
+### How it goes online
+
+`.github/workflows/deploy.yml` deploys the site to Vercel with [W3Dev/vercel-deploy](https://github.com/W3Dev/vercel-deploy). A change on `main` goes to production, and so does each weekly refresh. A pull request from a branch in this repository gets a preview. Pull requests from forks don't.
+
+It needs one repository secret, `VERCEL_TOKEN`. Without it, the workflow leaves a warning and deploys nothing. Vercel's own Git deploys are switched off in `vercel.json` and `web/vercel.json`, so nothing is deployed twice. There are two files so that the project's Root Directory on Vercel can be empty or `web`.
