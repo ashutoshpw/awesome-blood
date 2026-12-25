@@ -66,7 +66,7 @@ jobs:
         if: steps.token.outputs.found == 'true'
         with:
           vercel_token: ${{ secrets.VERCEL_TOKEN }}
-          vercel_org_id: team_M1i3qUTW4i3A6mETy54E1Fy8
+          vercel_org_id: team_XlKdoQLCLOaHFIGh0cZ5SJuv
           vercel_project_id: prj_TubjtpOqbtCkVJQewVlvsGAqz5iY
           vercel_project_name: awesome-blood
           package_manager: bun
