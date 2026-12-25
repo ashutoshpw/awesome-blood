@@ -7,40 +7,71 @@ import type { Activity } from "./export.ts";
 const path = resolve(ROOT, "data/activity.json");
 const previous: Activity = existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : {};
 const token = process.env.GITHUB_TOKEN;
-const headers = { accept: "application/vnd.github+json", ...(token && { authorization: `Bearer ${token}` }) };
+if (!token) throw new Error("Set GITHUB_TOKEN");
+
+// One query covers many repositories. Asking for each one on its own would pass GitHub's hourly limit for Actions.
+const BATCH = 50;
+const rows = readProjects();
 const next: Activity = {};
 const broken: string[] = [];
 
-async function github(route: string) {
-  const response = await fetch(`https://api.github.com/${route}`, { headers, signal: AbortSignal.timeout(20_000) });
+type Repo = {
+  stargazerCount: number;
+  isArchived: boolean;
+  defaultBranchRef: { target: { committedDate: string } } | null;
+} | null;
+
+async function askGitHub(batch: { id: string; owner: string; name: string }[]): Promise<Repo[]> {
+  const fields = "stargazerCount isArchived defaultBranchRef { target { ... on Commit { committedDate } } }";
+  const query = batch.map(
+    ({ owner, name }, i) => `r${i}: repository(owner: ${JSON.stringify(owner)}, name: ${JSON.stringify(name)}) { ${fields} }`,
+  );
+  const response = await fetch("https://api.github.com/graphql", {
+    method: "POST",
+    headers: { authorization: `Bearer ${token}` },
+    body: JSON.stringify({ query: `{ ${query.join("\n")} }` }),
+    signal: AbortSignal.timeout(30_000),
+  });
   if (!response.ok) throw new Error(`GitHub answered ${response.status}`);
-  return response.json();
+  const { data, errors } = await response.json();
+  // A missing repository is an error of its own, beside the data for the others.
+  if (!data) throw new Error(errors?.[0]?.message ?? "GitHub sent no data");
+  return batch.map((_, i) => data[`r${i}`]);
 }
 
-for (const row of readProjects()) {
+const repos = rows.flatMap((row) => {
   if (previous[row.id]) next[row.id] = previous[row.id];
-  const repo = row.url.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)$/)?.[1];
-  if (repo) {
-    try {
-      const [info, commits] = await Promise.all([github(`repos/${repo}`), github(`repos/${repo}/commits?per_page=1`)]);
-      next[row.id] = {
-        last_commit: commits[0].commit.committer.date.slice(0, 10),
-        stars: info.stargazers_count,
-        ...(info.archived && { archived: true }),
+  const [, owner, name] = row.url.match(/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)$/) ?? [];
+  return owner ? [{ id: row.id, owner, name }] : [];
+});
+for (let start = 0; start < repos.length; start += BATCH) {
+  const batch = repos.slice(start, start + BATCH);
+  const answers = await askGitHub(batch);
+  answers.forEach((repo, i) => {
+    const { id, owner, name } = batch[i];
+    if (!repo?.defaultBranchRef) broken.push(`${id}: https://github.com/${owner}/${name}`);
+    else {
+      next[id] = {
+        last_commit: repo.defaultBranchRef.target.committedDate.slice(0, 10),
+        stars: repo.stargazerCount,
+        ...(repo.isArchived && { archived: true }),
       };
-    } catch (error) {
-      broken.push(`${row.id}: ${row.url} (${(error as Error).message})`);
     }
-  }
-  if (row.demo_url) {
-    try {
-      const response = await fetch(row.demo_url, { signal: AbortSignal.timeout(20_000) });
-      if (!response.ok) throw new Error(`answered ${response.status}`);
-    } catch (error) {
-      broken.push(`${row.id}: ${row.demo_url} (${(error as Error).message})`);
-    }
-  }
+  });
 }
+
+await Promise.all(
+  rows
+    .filter((row) => row.demo_url)
+    .map(async (row) => {
+      try {
+        const response = await fetch(row.demo_url, { signal: AbortSignal.timeout(20_000) });
+        if (!response.ok) throw new Error(`answered ${response.status}`);
+      } catch (error) {
+        broken.push(`${row.id}: ${row.demo_url} (${(error as Error).message})`);
+      }
+    }),
+);
 
 const sorted = Object.fromEntries(Object.entries(next).sort(([a], [b]) => a.localeCompare(b)));
 writeFileSync(path, `${JSON.stringify(sorted, null, 2)}\n`);
