@@ -2,3 +2,7 @@ default: true
 
 # Entries hold long links and one-line descriptions.
 MD013: false
+
+# Each section has its own best picks.
+MD024:
+  siblings_only: true

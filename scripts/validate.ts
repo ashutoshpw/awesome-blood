@@ -1,4 +1,4 @@
-import { GET_IT, PLATFORMS, readProjects, SECTIONS, STATUSES, TIERS, list, type Row } from "./catalog.ts";
+import { GET_IT, LICENSE_LABELS, PLATFORMS, readProjects, SECTIONS, STATUSES, TIERS, list, type Row } from "./catalog.ts";
 
 export function problems(rows: Row[], today = new Date().toISOString().slice(0, 10)): string[] {
   const found: string[] = [];
@@ -10,7 +10,7 @@ export function problems(rows: Row[], today = new Date().toISOString().slice(0, 
       if (!allowed.includes(row[field])) say(`${field} must be one of ${allowed.join(", ")}`);
     };
 
-    for (const field of ["id", "name", "description", "best_for", "platforms", "url", "license", "last_verified"] as const) {
+    for (const field of ["id", "name", "description", "url", "license", "last_verified"] as const) {
       if (!row[field]) say(`${field} is required`);
     }
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.id)) say("id must be lowercase words joined by hyphens");
@@ -41,9 +41,9 @@ export function problems(rows: Row[], today = new Date().toISOString().slice(0, 
     } else if (row.last_verified > today) say("last_verified is in the future");
 
     if (row.tier === "best") {
-      if (row.status !== "built") say("a best pick must be built first");
+      if (!row.best_for) say("a best pick must say who it is for");
       if (row.tests !== "yes") say("a best pick needs tests");
-      if (row.license === "none") say("a best pick needs an open licence");
+      if (row.license in LICENSE_LABELS) say("a best pick needs an open licence");
     }
 
     const url = row.url.toLowerCase().replace(/(\.git)?\/?$/, "");

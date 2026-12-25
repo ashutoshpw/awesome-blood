@@ -6,16 +6,27 @@ export const CSV_PATH = "data/projects.csv";
 
 /** README and site sections, in reading order. Each is named for what a reader wants to do. */
 export const SECTIONS = [
-  { id: "apps", title: "Use an app", intro: "Finished programs you can use without knowing Blood." },
-  { id: "ai", title: "Work with AI agents", intro: "Agents, and tools that agents use." },
-  { id: "games", title: "Play and make games", intro: "Games to play, and what you need to make one." },
-  { id: "interfaces", title: "Build an app or interface", intro: "Terminal, desktop and mobile interfaces." },
-  { id: "graphics", title: "Draw graphics and text", intro: "Rendering, GPU access and text shaping." },
-  { id: "services", title: "Build a service or bot", intro: "Servers, bots and databases." },
-  { id: "text", title: "Work with text, web pages and scripts", intro: "Parsers, converters and embedded languages." },
-  { id: "science", title: "Do science", intro: "Research tools and numerical work." },
-  { id: "learn", title: "Learn Blood and set it up", intro: "Lessons, packaging and editor setup." },
+  { id: "desktop", title: "Use a desktop app", intro: "Everyday programs with a window." },
+  { id: "ai", title: "Work with AI agents", intro: "Agents, tools that agents use, and running models." },
+  { id: "terminal", title: "Work in the terminal", intro: "Command-line tools and terminal programs." },
+  { id: "games", title: "Play a game", intro: "Games to play, many of them in the browser." },
+  { id: "media", title: "Work with images, audio and video", intro: "Editors, players, converters and design tools." },
+  { id: "webapps", title: "Run a web app or service", intro: "Sites to use and services to host yourself." },
+  { id: "learn", title: "Learn Blood", intro: "Lessons, exercises and examples." },
+  { id: "dev", title: "Manage code and projects", intro: "Git tools, editors, plugins and packaging." },
+  { id: "web", title: "Build a web service or API", intro: "Frameworks, clients and protocols." },
+  { id: "data", title: "Store and convert data", intro: "Databases, drivers and file formats." },
+  { id: "network", title: "Network and stay secure", intro: "Networking tools, protocols and security." },
+  { id: "interfaces", title: "Build a user interface", intro: "Libraries for windows, terminals and web pages." },
+  { id: "mobile", title: "Build a mobile app", intro: "Blood on phones and tablets." },
+  { id: "gamedev", title: "Make a game", intro: "Engines, bindings and modding tools." },
+  { id: "libraries", title: "Add a library", intro: "General building blocks for Blood programs." },
+  { id: "systems", title: "Work with hardware and operating systems", intro: "Kernels, emulators, drivers and devices." },
+  { id: "science", title: "Do science, maths and finance", intro: "Research, simulation and number tools." },
 ] as const;
+
+/** Licence values for projects that aren't open source, and the label readers see. */
+export const LICENSE_LABELS: Record<string, string> = { none: "No licence", "not-open": "Not open source" };
 
 export const TIERS = ["best", "listed", "watch"] as const;
 export const PLATFORMS = ["linux", "macos", "windows", "web", "ios", "android", "playdate"] as const;
