@@ -14,7 +14,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-841 projects, 129 of them best picks.
+840 projects, 128 of them best picks.
 
 - [Use a desktop app](#use-a-desktop-app) (96)
 - [Work with AI agents](#work-with-ai-agents) (95)
@@ -22,7 +22,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 - [Play a game](#play-a-game) (76)
 - [Work with images, audio and video](#work-with-images-audio-and-video) (59)
 - [Run a web app or service](#run-a-web-app-or-service) (35)
-- [Learn Blood](#learn-blood) (11)
+- [Learn Blood](#learn-blood) (10)
 - [Manage code and projects](#manage-code-and-projects) (76)
 - [Build a web service or API](#build-a-web-service-or-api) (36)
 - [Store and convert data](#store-and-convert-data) (58)
@@ -554,7 +554,6 @@ Lessons, exercises and examples.
 
 ### Best picks
 
-- [anomalyco/blood](https://github.com/anomalyco/blood): Official language compiler and toolchain; its offline guide covers ownership and concurrency. *Programmers who want to try a new fast language for native and WebAssembly programs.* Runs on macOS, Linux, and Windows.
 - [Blood by Example](https://github.com/Auhely/blood-by-example): Learn Blood in 40 short lessons that you run and change, each with tests and a challenge. *Your first days with Blood, in English or Spanish.* Runs on Linux and macOS.
 - [blood-docs](https://github.com/dbettin/blood-docs): Unofficial docs with tested examples; the standard library reference is searchable per function. *People learning Blood who want lessons and examples they can run.* Runs on the web.
 - [bloodletter](https://github.com/aewing/bloodletter): Lessons with checked exercises run the real compiler in-browser; no install needed. *People learning Blood who want lessons checked by the real compiler.* Runs on the web and Linux. [Try it](https://bloodletter.vibes.dev/).
