@@ -56,6 +56,24 @@ jobs:
             echo "::warning::Nothing was deployed: the VERCEL_TOKEN secret is missing from this repository."
           fi
 
+      # Temporary: finds the id of the akx-open team. Prints nothing about other teams.
+      - name: Look up the akx-open team
+        if: steps.token.outputs.found == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          get() { curl -s -o "$RUNNER_TEMP/out.json" -w '%{http_code}' -H "Authorization: Bearer $VERCEL_TOKEN" "https://api.vercel.com$1"; }
+          echo "teams list: $(get '/v2/teams?limit=100')"
+          jq -r '"teams this token can open: \(.teams // [] | length)", (.teams // [] | .[] | select(.slug == "akx-open") | "akx-open is \(.id)")' "$RUNNER_TEMP/out.json"
+          id=$(jq -r '.teams // [] | .[] | select(.slug == "akx-open") | .id' "$RUNNER_TEMP/out.json")
+          echo "project without a team: $(get /v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY)"
+          if [ -n "$id" ]; then
+            echo "project in akx-open: $(get "/v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY?teamId=$id")"
+            jq -r '"name \(.name), root directory \(.rootDirectory), git link \(.link.type)", .error.code' "$RUNNER_TEMP/out.json"
+            echo "domains: $(get "/v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY/domains?teamId=$id")"
+            jq -r '.domains // [] | .[] | "\(.name) verified \(.verified)"' "$RUNNER_TEMP/out.json"
+          fi
+
       - uses: actions/checkout@v4
         if: steps.token.outputs.found == 'true'
         with:
