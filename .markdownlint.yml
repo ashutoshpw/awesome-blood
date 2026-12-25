@@ -1,0 +1,4 @@
+default: true
+
+# Entries hold long links and one-line descriptions.
+MD013: false

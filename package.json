@@ -1,0 +1,11 @@
+{
+  "name": "awesome-blood",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "validate": "bun scripts/validate.ts",
+    "check": "bun test scripts && bun scripts/validate.ts && bun scripts/build.ts --check"
+  }
+}

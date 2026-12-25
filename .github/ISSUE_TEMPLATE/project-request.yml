@@ -1,0 +1,38 @@
+name: Suggest a project
+description: Suggest a project built with Blood.
+title: "Add project: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Repository
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do, and who is it for?
+      description: One or two plain sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: try
+    attributes:
+      label: How can someone use it today?
+      description: A release, a live demo, a package to add, or build steps.
+    validations:
+      required: true
+  - type: textarea
+    id: unfinished
+    attributes:
+      label: What is unfinished?
+      description: Missing features, known problems, or anything people should not rely on yet.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It isn't on the list already.
+          required: true
+        - label: I work on this project.
