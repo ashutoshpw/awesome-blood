@@ -1,0 +1,31 @@
+name: Refresh activity
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Ask GitHub for commit dates and stars, and check demo pages
+        run: bun run refresh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save what changed
+        if: ${{ !cancelled() }}
+        run: |
+          git diff --quiet -- data/activity.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh project activity" -- data/activity.json
+          git push
