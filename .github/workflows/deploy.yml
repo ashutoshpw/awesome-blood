@@ -63,16 +63,14 @@ jobs:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: |
           get() { curl -s -o "$RUNNER_TEMP/out.json" -w '%{http_code}' -H "Authorization: Bearer $VERCEL_TOKEN" "https://api.vercel.com$1"; }
-          echo "teams list: $(get '/v2/teams?limit=100')"
-          jq -r '"teams this token can open: \(.teams // [] | length)", (.teams // [] | .[] | select(.slug == "akx-open") | "akx-open is \(.id)")' "$RUNNER_TEMP/out.json"
-          id=$(jq -r '.teams // [] | .[] | select(.slug == "akx-open") | .id' "$RUNNER_TEMP/out.json")
-          echo "project without a team: $(get /v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY)"
-          if [ -n "$id" ]; then
-            echo "project in akx-open: $(get "/v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY?teamId=$id")"
-            jq -r '"name \(.name), root directory \(.rootDirectory), git link \(.link.type)", .error.code' "$RUNNER_TEMP/out.json"
-            echo "domains: $(get "/v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY/domains?teamId=$id")"
-            jq -r '.domains // [] | .[] | "\(.name) verified \(.verified)"' "$RUNNER_TEMP/out.json"
-          fi
+          jq -r '"reason: \(.error.code)"' <(curl -s -H "Authorization: Bearer $VERCEL_TOKEN" https://api.vercel.com/v2/teams) || true
+          echo "project: $(get /v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY)"
+          jq -r '"owner \(.accountId)", "name \(.name), root directory \(.rootDirectory), git link \(.link.type), framework \(.framework)"' "$RUNNER_TEMP/out.json"
+          id=$(jq -r .accountId "$RUNNER_TEMP/out.json")
+          echo "team lookup: $(get "/v2/teams/$id")"; jq -r '"slug \(.slug), \(.error.code)"' "$RUNNER_TEMP/out.json"
+          echo "project with teamId: $(get "/v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY?teamId=$id")"
+          echo "domains: $(get "/v9/projects/prj_TubjtpOqbtCkVJQewVlvsGAqz5iY/domains?teamId=$id")"
+          jq -r '.domains // [] | .[] | "domain \(.name) verified \(.verified)"' "$RUNNER_TEMP/out.json"
 
       - uses: actions/checkout@v4
         if: steps.token.outputs.found == 'true'
