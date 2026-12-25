@@ -6,7 +6,7 @@ import { problems } from "./validate.ts";
 const good: Row = {
   id: "demo",
   name: "Demo",
-  section: "apps",
+  section: "desktop",
   tier: "listed",
   description: "Does one thing.",
   best_for: "Testing.",
@@ -45,9 +45,10 @@ test("refuses bad values", () => {
   }
 });
 
-test("a best pick must be built, tested and licensed", () => {
-  expect(check({ tier: "best", tests: "no", license: "none" })).toHaveLength(3);
-  expect(check({ tier: "best", status: "built" })).toEqual([]);
+test("a best pick needs tests, a licence and a reader", () => {
+  expect(check({ tier: "best", tests: "no", license: "none", best_for: "" })).toHaveLength(3);
+  expect(check({ tier: "best" })).toEqual([]);
+  expect(check({ license: "none", best_for: "", platforms: "" })).toEqual([]);
 });
 
 test("finds the same repository listed twice", () => {
@@ -62,6 +63,11 @@ test("hides watched projects and puts best picks first", () => {
   ]);
   expect(text).not.toContain("Watched one");
   expect(text.indexOf("Best one")).toBeLessThan(text.indexOf("Listed one"));
+});
+
+test("labels projects without an open licence", () => {
+  expect(renderProjects([{ ...good, license: "none" }])).toContain("**No licence.**");
+  expect(renderProjects([{ ...good, license: "not-open" }])).toContain("**Not open source.**");
 });
 
 test("building twice changes nothing", () => {

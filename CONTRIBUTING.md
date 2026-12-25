@@ -11,7 +11,9 @@ Thank you for helping. This list is for people who want to use or learn from wha
 5. **It says what is unfinished.** This matters most for security, money, personal data and partial ports.
 6. **There is a specific reason to use it.** We can say who it helps and with what. Stars don't count.
 
-A listed project meets rules 1, 2, 4, 5 and 6, and its entry says so when it has no tests. A **best pick** meets all six, and we have built it and run its tests.
+A **best pick** meets all six rules. A listed project meets rules 1, 2, 5 and 6, and its entry says so when it has no tests.
+
+An app or game that you can use as it is can be listed with no open licence, and its entry carries a **No licence** or **Not open source** label. A library can't, because nobody could build on it.
 
 A project comes off the list when it stops building on a recent Blood version, disappears, or no longer meets the rules.
 
@@ -36,13 +38,13 @@ You need [Bun](https://bun.sh). There is nothing to install.
 | `section` | One of the section ids in [`scripts/catalog.ts`](scripts/catalog.ts). |
 | `tier` | `listed`, `best`, or `watch` for a promising project that isn't shown yet. |
 | `description` | What it does, in one plain sentence of up to 160 characters. |
-| `best_for` | Who it helps, and with what. |
-| `platforms` | Any of `linux`, `macos`, `windows`, `web`, `ios`, `android`, `playdate`, joined with `;`. |
+| `best_for` | Who it helps, and with what. Needed for a best pick. |
+| `platforms` | Where the project says it runs or tests it. Empty if it doesn't say. Any of `linux`, `macos`, `windows`, `web`, `ios`, `android`, `playdate`, joined with `;`. |
 | `get_it` | `download`, `package`, `browser` or `build`. |
 | `install` | One command to copy, if there is one. Never a download piped into a shell. |
 | `url` | The repository. |
 | `demo_url` | A page where people can try it, if there is one. |
-| `license` | The SPDX id, like `MIT`. |
+| `license` | The SPDX id, like `MIT`. `none` when there is no licence, `not-open` when the licence isn't an open one. |
 | `blood_version` | The Blood version the project names, like `0.0.23`. |
 | `tests` | `yes` or `no`. |
 | `last_verified` | The day someone last checked the project, as `YYYY-MM-DD`. |
