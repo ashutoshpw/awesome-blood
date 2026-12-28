@@ -14,16 +14,16 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-840 projects, 128 of them best picks.
+844 projects, 128 of them best picks.
 
 - [Use a desktop app](#use-a-desktop-app) (96)
-- [Work with AI agents](#work-with-ai-agents) (95)
+- [Work with AI agents](#work-with-ai-agents) (97)
 - [Work in the terminal](#work-in-the-terminal) (93)
 - [Play a game](#play-a-game) (76)
 - [Work with images, audio and video](#work-with-images-audio-and-video) (59)
 - [Run a web app or service](#run-a-web-app-or-service) (35)
 - [Learn Blood](#learn-blood) (10)
-- [Manage code and projects](#manage-code-and-projects) (76)
+- [Manage code and projects](#manage-code-and-projects) (78)
 - [Build a web service or API](#build-a-web-service-or-api) (36)
 - [Store and convert data](#store-and-convert-data) (58)
 - [Network and stay secure](#network-and-stay-secure) (44)
@@ -166,6 +166,7 @@ Agents, tools that agents use, and running models.
 - [argos](https://github.com/ribelo/argos): Headless Wayland desktops let AI agents run GUI apps without focus clashes. Runs on Linux.
 - [BAdk](https://github.com/six-tech/BAdk): Agent framework with tools, MCP, guardrails and SQLite or Postgres storage.
 - [baenv/marrow](https://github.com/baenv/marrow): Mac app finds stale or unused Claude Code memory notes and tests fixes first. Runs on macOS. [Try it](https://marrow.nineheavens.online).
+- [bbrain](https://github.com/vilmerfrost/bbrain): Indexes multi-repo code symbols, git history and decisions into one local SQLite file so coding agents see what is live or missing offline. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
 - [bctx](https://github.com/saadel/bctx): Local code index so agents query callers and impact without reading whole files. Runs on macOS.
 - [bfazai](https://github.com/nathabonfim59/bfazai): Voice or typed requests drive Wayland desktops; stops when you touch input. Runs on Linux.
 - [bitter-memory](https://github.com/0x7067/bitter-memory): Cited, searchable memory of coding-agent sessions; traces code back to its conversation. Runs on Linux and macOS. **No licence.**
@@ -189,6 +190,7 @@ Agents, tools that agents use, and running models.
 - [bloody-find](https://github.com/KostasKgr/bloody-find): GNU find for coding agents, limited to search and print; blocks deletes. Runs on Linux.
 - [bloody-qmd](https://github.com/bangedorrunt/bloody-qmd): Local keyword and vector search over notes and files, with an MCP server. Runs on Linux and macOS.
 - [bloody-tokens](https://github.com/mixlayer/bloody-tokens): Local Qwen3 models in terminal or OpenAI-style server, no CUDA or Python stack. Runs on Linux. **No licence.**
+- [bview](https://github.com/vilmerfrost/bview): Drives headless Chrome over CDP to give coding agents compact DOM maps, visual and accessibility checks, load tests and HTML reports. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
 - [capy-discord](https://github.com/lassejlv/capy-discord): Discord bot runs Capy coding agents from mentions and DMs, for allowlisted people. **No licence.**
 - [clanka](https://github.com/jfalava/clanka): Chat companion with encrypted local memory, any OpenAI-compatible model, and editable lore files. Runs on Linux and macOS.
 - [claude-agents-sdk-blood](https://github.com/jimmystridh/claude-agents-sdk-blood): Runs Claude Code inside your own programs, with permission checks and stored sessions.
@@ -618,6 +620,8 @@ Git tools, editors, plugins and packaging.
 - [bpurs](https://github.com/arazorda/bpurs): PureScript 0.15 to JavaScript compiler as one binary for faster large Spago builds. Runs on macOS. **No licence.**
 - [bpython](https://github.com/jgarzik/bpython): Python 3.12 interpreter without a GIL; 1,066 of 1,404 differential tests pass. Runs on Linux.
 - [bs](https://github.com/pjlast/bs): Checks plain JavaScript in HTML script tags with no config; flags uncaught throws. **No licence.**
+- [bsynth](https://github.com/vilmerfrost/bsynth): Scans repositories for race, lock and crash-durability hazards and shrinks failing chaos timelines into minimal reproducible proofs. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
+- [btest](https://github.com/vilmerfrost/btest): Runs Python and Blood test suites from one native binary with caching, copy-on-write fixtures, chaos replay and a pure-Blood Python engine. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
 - [celados/vein](https://github.com/celados/vein): Compiles TypeScript ahead of time to native code for apps that forbid JIT.
 - [cesarh1094/bloodwork](https://github.com/cesarh1094/bloodwork): TypeScript test runner in Jest or Vitest style; planted bugs expose weak tests. Runs on macOS and Linux.
 - [cljs-ts](https://github.com/stasgavrylov/cljs-ts): Compiles ClojureScript to CommonJS JavaScript and TypeScript declaration files, no JVM. Runs on macOS and Linux. **No licence.**
