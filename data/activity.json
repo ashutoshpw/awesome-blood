@@ -1,23 +1,23 @@
 {
   "acp-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "agent-fx-blood": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-26",
+    "stars": 2
   },
   "agentblood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "amqp-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "analytico": {
     "last_commit": "2026-12-25",
-    "stars": 0
+    "stars": 1
   },
   "aorta": {
     "last_commit": "2026-12-24",
@@ -28,35 +28,35 @@
     "stars": 0
   },
   "arbo-monitor": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "argos": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 6
   },
   "arteria": {
     "last_commit": "2026-12-23",
-    "stars": 4
+    "stars": 7
   },
   "artery-codebam": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "artery-davidecarvalho": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 3
   },
   "artery-matthewp": {
-    "last_commit": "2026-12-25",
-    "stars": 31
+    "last_commit": "2026-12-27",
+    "stars": 44
   },
   "atelier": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "atlas": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "backwall": {
@@ -68,40 +68,40 @@
     "stars": 1
   },
   "bandage": {
-    "last_commit": "2026-12-25",
-    "stars": 43
+    "last_commit": "2026-12-27",
+    "stars": 64
   },
   "baoc": {
     "last_commit": "2026-12-25",
     "stars": 0
   },
   "barometer": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "batatui": {
     "last_commit": "2026-12-23",
-    "stars": 86
+    "stars": 101
   },
   "bath": {
     "last_commit": "2026-12-23",
     "stars": 1
   },
   "bbox3d": {
-    "last_commit": "2026-12-24",
-    "stars": 2
+    "last_commit": "2026-12-27",
+    "stars": 65
   },
   "bcore": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 1
   },
   "bcsx2": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 2
   },
   "bctx": {
-    "last_commit": "2026-12-23",
-    "stars": 3
+    "last_commit": "2026-12-27",
+    "stars": 6
   },
   "bdictate": {
     "last_commit": "2026-12-23",
@@ -112,59 +112,59 @@
     "stars": 1
   },
   "bdiff-maria-rcks": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-28",
+    "stars": 2
   },
   "bdiff-smrdotgg": {
     "last_commit": "2026-12-23",
-    "stars": 2
+    "stars": 3
   },
   "bdrive": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "beacon": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bemd": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bernel": {
-    "last_commit": "2026-12-24",
-    "stars": 4
+    "last_commit": "2026-12-28",
+    "stars": 8
   },
   "better-invoice": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "bevm": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 2
   },
   "bfazai": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "bfps": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "bgpu": {
-    "last_commit": "2026-12-24",
-    "stars": 23
+    "last_commit": "2026-12-27",
+    "stars": 57
   },
   "bgron": {
     "last_commit": "2026-12-23",
-    "stars": 3
+    "stars": 4
   },
   "bgzip": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "bh": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 3
   },
   "bhead": {
@@ -180,7 +180,7 @@
     "stars": 3
   },
   "binary-decompile": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "birds-rally": {
@@ -188,7 +188,7 @@
     "stars": 0
   },
   "birror": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "bite": {
@@ -208,47 +208,47 @@
     "stars": 0
   },
   "blade": {
-    "last_commit": "2026-12-25",
-    "stars": 18
+    "last_commit": "2026-12-28",
+    "stars": 26
   },
   "blake3": {
     "last_commit": "2026-12-24",
     "stars": 4
   },
   "blastro": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "bleedhix": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-25",
+    "stars": 1
   },
   "bleet": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 2
   },
   "bless": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blibc": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bliggity": {
-    "last_commit": "2026-12-25",
-    "stars": 13
+    "last_commit": "2026-12-27",
+    "stars": 14
   },
   "blood-actor": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-adb-client": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "blood-agent": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-amkhoyan": {
@@ -256,11 +256,11 @@
     "stars": 0
   },
   "blood-analyzer": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 3
   },
   "blood-apogee": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "blood-arcade": {
@@ -268,7 +268,7 @@
     "stars": 0
   },
   "blood-atoll": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-attention": {
@@ -276,27 +276,27 @@
     "stars": 0
   },
   "blood-audio": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-aws-adonm": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-aws-guizmaii-opensource": {
-    "last_commit": "2026-12-25",
-    "stars": 6
+    "last_commit": "2026-12-28",
+    "stars": 14
   },
   "blood-aws-hsyntax": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-backdrop": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-backup": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-bank-andcross-studio": {
@@ -304,11 +304,11 @@
     "stars": 1
   },
   "blood-bank-gcole14": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-beat": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-25",
     "stars": 0
   },
   "blood-bitset": {
@@ -320,7 +320,7 @@
     "stars": 0
   },
   "blood-bm25": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-body-run": {
@@ -328,24 +328,24 @@
     "stars": 0
   },
   "blood-bonk": {
-    "last_commit": "2026-12-20",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-borne": {
     "last_commit": "2026-12-25",
-    "stars": 45
+    "stars": 49
   },
   "blood-brain-barrier": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "blood-brotli": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-by-example": {
-    "last_commit": "2026-12-24",
-    "stars": 4
+    "last_commit": "2026-12-26",
+    "stars": 7
   },
   "blood-calculator": {
     "last_commit": "2026-12-23",
@@ -356,7 +356,7 @@
     "stars": 0
   },
   "blood-cartograph": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-cli": {
@@ -369,30 +369,30 @@
   },
   "blood-computer-use": {
     "last_commit": "2026-12-23",
-    "stars": 31
+    "stars": 50
   },
   "blood-console": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-credentials": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-data": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-daybook": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-dm": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "blood-docs": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-dotenv": {
@@ -400,15 +400,15 @@
     "stars": 0
   },
   "blood-drive": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 2
   },
   "blood-earcut": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "blood-edit-msalexms": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-edit-patrickhaahr": {
@@ -420,35 +420,35 @@
     "stars": 0
   },
   "blood-editor-msalexms": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-etcd": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "blood-etch": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-farad": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-feed": {
-    "last_commit": "2026-12-25",
-    "stars": 2
+    "last_commit": "2026-12-27",
+    "stars": 3
   },
   "blood-fetch": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "blood-filesearch": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-firefly": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-fl-mcp": {
@@ -468,11 +468,11 @@
     "stars": 0
   },
   "blood-folio": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "blood-font-raster": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-fortran": {
@@ -480,7 +480,7 @@
     "stars": 2
   },
   "blood-foundationdb": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-25",
     "stars": 0
   },
   "blood-frontmatter": {
@@ -488,11 +488,11 @@
     "stars": 0
   },
   "blood-fulcrum": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "blood-galley": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-gd": {
@@ -500,15 +500,15 @@
     "stars": 0
   },
   "blood-geo": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 2
   },
   "blood-gltf": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "blood-golem": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 10
   },
   "blood-gpu": {
@@ -516,11 +516,11 @@
     "stars": 2
   },
   "blood-groove": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "blood-hearth": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-hf": {
@@ -528,11 +528,11 @@
     "stars": 0
   },
   "blood-highlight": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-hnsw": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-hook": {
@@ -540,12 +540,12 @@
     "stars": 0
   },
   "blood-html": {
-    "last_commit": "2026-12-25",
-    "stars": 4
+    "last_commit": "2026-12-27",
+    "stars": 10
   },
   "blood-html-template": {
-    "last_commit": "2026-12-25",
-    "stars": 2
+    "last_commit": "2026-12-26",
+    "stars": 3
   },
   "blood-html5": {
     "last_commit": "2026-12-24",
@@ -560,19 +560,19 @@
     "stars": 0
   },
   "blood-hunt": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blood-icons": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-ide": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 4
   },
   "blood-inet": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-infer": {
@@ -593,14 +593,14 @@
   },
   "blood-jmeter-poc": {
     "last_commit": "2026-12-25",
-    "stars": 0
+    "stars": 1
   },
   "blood-json": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "blood-jsonc": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-jsonschema": {
@@ -608,7 +608,7 @@
     "stars": 0
   },
   "blood-jwt": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-kernels": {
@@ -616,7 +616,7 @@
     "stars": 6
   },
   "blood-kestrel": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-kube": {
@@ -636,11 +636,11 @@
     "stars": 0
   },
   "blood-landnav": {
-    "last_commit": "2026-12-23",
-    "stars": 2
+    "last_commit": "2026-12-26",
+    "stars": 3
   },
   "blood-lantern": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-license": {
@@ -652,15 +652,15 @@
     "stars": 0
   },
   "blood-lode": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-logtime": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-mail": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-markdown": {
@@ -669,27 +669,27 @@
   },
   "blood-math3d": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "blood-mcp-andreagriffiths11": {
     "last_commit": "2026-12-23",
-    "stars": 16
+    "stars": 19
   },
   "blood-mcp-ericfode": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "blood-mcp-msalexms": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-mcp-sdk": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-messages": {
     "last_commit": "2026-12-24",
-    "stars": 6
+    "stars": 7
   },
   "blood-metal": {
     "last_commit": "2026-12-22",
@@ -708,8 +708,8 @@
     "stars": 1
   },
   "blood-native": {
-    "last_commit": "2026-12-25",
-    "stars": 230
+    "last_commit": "2026-12-27",
+    "stars": 433
   },
   "blood-native-rhein-industries": {
     "last_commit": "2026-12-23",
@@ -717,7 +717,7 @@
     "archived": true
   },
   "blood-neotales": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blood-nfd": {
@@ -725,7 +725,7 @@
     "stars": 0
   },
   "blood-nightjar": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-ninja": {
@@ -733,12 +733,12 @@
     "stars": 0
   },
   "blood-nix": {
-    "last_commit": "2026-12-25",
-    "stars": 25
+    "last_commit": "2026-12-27",
+    "stars": 33
   },
   "blood-nix-polyvariant": {
-    "last_commit": "2026-12-23",
-    "stars": 14
+    "last_commit": "2026-12-26",
+    "stars": 13
   },
   "blood-nix-sakompella": {
     "last_commit": "2026-12-25",
@@ -749,12 +749,12 @@
     "stars": 4
   },
   "blood-oath-baronunread": {
-    "last_commit": "2026-12-25",
-    "stars": 14
+    "last_commit": "2026-12-28",
+    "stars": 34
   },
   "blood-oath-komplexkonjugat": {
-    "last_commit": "2026-12-25",
-    "stars": 2
+    "last_commit": "2026-12-27",
+    "stars": 16
   },
   "blood-oauth": {
     "last_commit": "2026-12-23",
@@ -765,16 +765,16 @@
     "stars": 0
   },
   "blood-of-duty": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blood-optic": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-osc": {
     "last_commit": "2026-12-24",
-    "stars": 0
+    "stars": 1
   },
   "blood-pages": {
     "last_commit": "2026-12-24",
@@ -785,23 +785,23 @@
     "stars": 0
   },
   "blood-patch-six": {
-    "last_commit": "2026-12-24",
-    "stars": 12
+    "last_commit": "2026-12-25",
+    "stars": 14
   },
   "blood-pdf-ikurotime": {
     "last_commit": "2026-12-24",
     "stars": 2
   },
   "blood-pdf-luisfelipeluis49": {
-    "last_commit": "2026-12-25",
-    "stars": 6
+    "last_commit": "2026-12-27",
+    "stars": 13
   },
   "blood-pdf-prasdud": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "blood-pgkit": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-pulse": {
@@ -813,7 +813,7 @@
     "stars": 0
   },
   "blood-qr": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-quant": {
@@ -821,27 +821,27 @@
     "stars": 0
   },
   "blood-quarry": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-react-compiler": {
-    "last_commit": "2026-12-24",
-    "stars": 4
+    "last_commit": "2026-12-27",
+    "stars": 5
   },
   "blood-ridgeline": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-rivet": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "blood-rtc": {
     "last_commit": "2026-12-24",
-    "stars": 0
+    "stars": 1
   },
   "blood-runes": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-safari": {
@@ -850,11 +850,11 @@
   },
   "blood-samples": {
     "last_commit": "2026-12-23",
-    "stars": 6
+    "stars": 7
   },
   "blood-scanner": {
-    "last_commit": "2026-12-25",
-    "stars": 2
+    "last_commit": "2026-12-28",
+    "stars": 63
   },
   "blood-sdk": {
     "last_commit": "2026-12-23",
@@ -869,31 +869,31 @@
     "stars": 0
   },
   "blood-sessions": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-sessionwatch": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-settings": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-sftp": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-shop": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blood-shuttle": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-slack": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-25",
     "stars": 0
   },
   "blood-snake": {
@@ -901,11 +901,11 @@
     "stars": 0
   },
   "blood-snippets": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-snmp": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blood-solar-sim": {
@@ -913,11 +913,11 @@
     "stars": 0
   },
   "blood-soundloom": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-spacemolt": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "blood-speculative": {
@@ -925,47 +925,47 @@
     "stars": 0
   },
   "blood-sport": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blood-spruce": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-sql-adonm": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-sql-pauldix": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 3
   },
   "blood-squared": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "blood-ssh": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-strata": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-subtitle": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "blood-table": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "blood-termstream": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-testcontainers": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 6
   },
   "blood-token": {
@@ -974,14 +974,14 @@
   },
   "blood-transfusion": {
     "last_commit": "2026-12-25",
-    "stars": 27
+    "stars": 54
   },
   "blood-ts-mode": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-update": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-utils": {
@@ -989,7 +989,7 @@
     "stars": 0
   },
   "blood-vault": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-views": {
@@ -997,15 +997,15 @@
     "stars": 0
   },
   "blood-wayland-shm": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-web-adonm": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "blood-web-vibesdotdev": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-25",
     "stars": 0
   },
   "blood-wikilink": {
@@ -1013,27 +1013,27 @@
     "stars": 0
   },
   "blood-winshells": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-woff": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-workers": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-writer": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "blood-xlsx": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "blood-xr": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blood-yaml": {
@@ -1041,15 +1041,15 @@
     "stars": 0
   },
   "blood-yamux": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "blood-zed": {
-    "last_commit": "2026-12-25",
-    "stars": 2
+    "last_commit": "2026-12-27",
+    "stars": 4
   },
   "bloodb": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bloodbath": {
@@ -1057,7 +1057,7 @@
     "stars": 5
   },
   "bloodbin": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-25",
     "stars": 0
   },
   "bloodbond": {
@@ -1069,11 +1069,11 @@
     "stars": 2
   },
   "bloodborne": {
-    "last_commit": "2026-12-25",
-    "stars": 8
+    "last_commit": "2026-12-28",
+    "stars": 12
   },
   "bloodbox": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloodbuzz": {
@@ -1085,11 +1085,11 @@
     "stars": 0
   },
   "bloodcharts": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodcheck": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bloodchef": {
@@ -1097,16 +1097,16 @@
     "stars": 0
   },
   "bloodclaat": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bloodcode": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodcord": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 2
   },
   "bloodcraft-agnogad": {
     "last_commit": "2026-12-24",
@@ -1117,8 +1117,8 @@
     "stars": 0
   },
   "bloodcraft-nearbycoder": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "bloodcraft-smile-minecraft": {
     "last_commit": "2026-12-25",
@@ -1129,28 +1129,28 @@
     "stars": 0
   },
   "blooddb": {
-    "last_commit": "2026-12-25",
-    "stars": 83
+    "last_commit": "2026-12-28",
+    "stars": 141
   },
   "bloodelf": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "blooder": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-25",
     "stars": 0
   },
   "bloodfin": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodflow": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bloodfmt": {
     "last_commit": "2026-12-23",
-    "stars": 1
+    "stars": 2
   },
   "bloodforge": {
     "last_commit": "2026-12-23",
@@ -1158,31 +1158,31 @@
   },
   "bloodgraph": {
     "last_commit": "2026-12-24",
-    "stars": 6
+    "stars": 7
   },
   "bloodhook": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "bloodhound": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloodier": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "bloodjs": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 26
   },
   "bloodlan": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "bloodle": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "bloodleaks": {
     "last_commit": "2026-12-23",
@@ -1193,19 +1193,19 @@
     "stars": 1
   },
   "bloodletter": {
-    "last_commit": "2026-12-24",
-    "stars": 2
+    "last_commit": "2026-12-26",
+    "stars": 3
   },
   "bloodlight": {
     "last_commit": "2026-12-25",
-    "stars": 2
+    "stars": 4
   },
   "bloodline-davedbase": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "bloodline-dhcrzf": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodline-evalexpr": {
@@ -1217,15 +1217,15 @@
     "stars": 0
   },
   "bloodline-gothammm": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bloodline-mattmartinez": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "bloodline-saeedvaziry": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 3
   },
   "bloodline-saieshshirodkar": {
@@ -1233,7 +1233,7 @@
     "stars": 4
   },
   "bloodline-tiagoamaro": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodliner": {
@@ -1241,20 +1241,20 @@
     "stars": 0
   },
   "bloodlings": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 6
   },
   "bloodlog": {
     "last_commit": "2026-12-25",
-    "stars": 2
+    "stars": 5
   },
   "bloodmagic": {
-    "last_commit": "2026-12-25",
-    "stars": 2
+    "last_commit": "2026-12-28",
+    "stars": 12
   },
   "bloodmap": {
     "last_commit": "2026-12-25",
-    "stars": 0
+    "stars": 1
   },
   "bloodmark-farhanmansurii": {
     "last_commit": "2026-12-25",
@@ -1269,7 +1269,7 @@
     "stars": 0
   },
   "bloodmesh": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloodmoon": {
@@ -1277,7 +1277,7 @@
     "stars": 0
   },
   "bloodmpeg": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodoro": {
@@ -1294,14 +1294,14 @@
   },
   "bloodpress": {
     "last_commit": "2026-12-24",
-    "stars": 1
+    "stars": 2
   },
   "bloodprint": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloodrdp": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodring": {
@@ -1309,11 +1309,11 @@
     "stars": 0
   },
   "bloodroot": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 2
   },
   "bloodroyale": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "bloodseal": {
@@ -1330,11 +1330,11 @@
   },
   "bloodshot-danigarridonunez": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 2
   },
   "bloodshot-evalexpr": {
     "last_commit": "2026-12-23",
-    "stars": 1
+    "stars": 2
   },
   "bloodshot-hallzyx": {
     "last_commit": "2026-12-23",
@@ -1357,11 +1357,11 @@
     "stars": 1
   },
   "bloodstremio": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "bloodstro": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloodswarm": {
@@ -1369,11 +1369,11 @@
     "stars": 1
   },
   "bloodsweeper": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "bloodtag": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloodtb": {
@@ -1386,7 +1386,7 @@
   },
   "bloodtop": {
     "last_commit": "2026-12-25",
-    "stars": 12
+    "stars": 15
   },
   "bloodtorrent": {
     "last_commit": "2026-12-24",
@@ -1397,7 +1397,7 @@
     "stars": 0
   },
   "bloodtype": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 8
   },
   "bloodverse": {
@@ -1406,10 +1406,10 @@
   },
   "bloodvh": {
     "last_commit": "2026-12-24",
-    "stars": 3
+    "stars": 4
   },
   "bloodwalk": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodwitness": {
@@ -1417,7 +1417,7 @@
     "stars": 0
   },
   "bloodwork-cesarh1094": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bloodwork-dhcrzf": {
@@ -1425,12 +1425,12 @@
     "stars": 0
   },
   "bloodwork-gothammm": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloodwork-needle-tools": {
     "last_commit": "2026-12-24",
-    "stars": 12
+    "stars": 14
   },
   "bloodworks": {
     "last_commit": "2026-12-24",
@@ -1441,11 +1441,11 @@
     "stars": 0
   },
   "bloody-anydoc": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloody-docs": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bloody-find": {
@@ -1473,27 +1473,27 @@
     "stars": 0
   },
   "bloody-qmd": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "bloody-santa": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 0
   },
   "bloody-secrets": {
     "last_commit": "2026-12-25",
-    "stars": 2
+    "stars": 1
   },
   "bloody-tokens": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "bloody-tsc": {
-    "last_commit": "2026-12-25",
-    "stars": 7
+    "last_commit": "2026-12-27",
+    "stars": 10
   },
   "bloodyapi": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "bloodyarrow": {
@@ -1513,8 +1513,8 @@
     "stars": 1
   },
   "bloodyframes": {
-    "last_commit": "2026-12-25",
-    "stars": 22
+    "last_commit": "2026-12-27",
+    "stars": 35
   },
   "bloodyrelease": {
     "last_commit": "2026-12-24",
@@ -1533,8 +1533,8 @@
     "stars": 6
   },
   "blotion": {
-    "last_commit": "2026-12-23",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 4
   },
   "blu": {
     "last_commit": "2026-12-23",
@@ -1545,15 +1545,15 @@
     "stars": 0
   },
   "blud-onenoted": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "bludra": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "blutwurst": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bmap": {
@@ -1565,20 +1565,20 @@
     "stars": 2
   },
   "bmux": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "bob-blood": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "bolts": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "bones-games-engine": {
-    "last_commit": "2026-12-25",
-    "stars": 24
+    "last_commit": "2026-12-27",
+    "stars": 39
   },
   "boodle": {
     "last_commit": "2026-12-23",
@@ -1589,7 +1589,7 @@
     "stars": 0
   },
   "bopenapi": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "bouldering-lingo": {
@@ -1597,47 +1597,47 @@
     "stars": 0
   },
   "bp": {
-    "last_commit": "2026-12-24",
-    "stars": 3
+    "last_commit": "2026-12-26",
+    "stars": 5
   },
   "bpack": {
     "last_commit": "2026-12-23",
-    "stars": 27
+    "stars": 28
   },
   "bpip": {
     "last_commit": "2026-12-23",
-    "stars": 19
+    "stars": 25
   },
   "bproc": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-28",
+    "stars": 2
   },
   "bpurs": {
     "last_commit": "2026-12-24",
     "stars": 2
   },
   "bpython": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 3
   },
   "bqtools": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "bquic": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 2
   },
   "breactive": {
     "last_commit": "2026-12-25",
     "stars": 0
   },
   "brep": {
-    "last_commit": "2026-12-24",
-    "stars": 2
+    "last_commit": "2026-12-28",
+    "stars": 4
   },
   "bs": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "bsed-felinestatemachine": {
@@ -1649,19 +1649,19 @@
     "stars": 1
   },
   "bsh": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 1
   },
   "bson-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "bsort": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "bsoup": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 3
   },
   "bsv": {
@@ -1669,7 +1669,7 @@
     "stars": 0
   },
   "bsys": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "btar": {
@@ -1677,31 +1677,31 @@
     "stars": 1
   },
   "btorrent": {
-    "last_commit": "2026-12-25",
-    "stars": 62
+    "last_commit": "2026-12-27",
+    "stars": 67
   },
   "btree": {
     "last_commit": "2026-12-25",
     "stars": 2
   },
   "buckdb": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 1
   },
   "buddyclip": {
     "last_commit": "2026-12-24",
     "stars": 1
   },
   "burl": {
-    "last_commit": "2026-12-24",
-    "stars": 2
+    "last_commit": "2026-12-28",
+    "stars": 4
   },
   "bwl": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 3
   },
   "cabal": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "capnp-blood": {
@@ -1717,11 +1717,11 @@
     "stars": 0
   },
   "casket": {
-    "last_commit": "2026-12-22",
-    "stars": 13
+    "last_commit": "2026-12-26",
+    "stars": 15
   },
   "chimebound-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "chum": {
@@ -1730,14 +1730,14 @@
   },
   "cinema": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "clanka": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "claude-agents-sdk-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "claude-clot-engine": {
@@ -1746,10 +1746,10 @@
   },
   "cljs-ts": {
     "last_commit": "2026-12-24",
-    "stars": 0
+    "stars": 1
   },
   "clok": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "clot-consolelabs": {
@@ -1761,7 +1761,7 @@
     "stars": 0
   },
   "clot-michidk": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "clot-praffiii": {
@@ -1769,7 +1769,7 @@
     "stars": 0
   },
   "clot-tyrannyme": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "clotgpt": {
@@ -1781,7 +1781,7 @@
     "stars": 27
   },
   "clotwork": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "coagulate": {
@@ -1790,31 +1790,31 @@
   },
   "cocaine": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "codex-sdk-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "coding-kit": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 8
   },
   "connect-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "context": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "continuum": {
     "last_commit": "2026-12-22",
-    "stars": 0
+    "stars": 1
   },
   "controlsys-blood": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "coroner": {
     "last_commit": "2026-12-23",
@@ -1825,35 +1825,35 @@
     "stars": 0
   },
   "coven": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 3
   },
   "crimson": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "crucible-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "crypt": {
-    "last_commit": "2026-12-24",
-    "stars": 308
+    "last_commit": "2026-12-28",
+    "stars": 324
   },
   "cutline": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "cyclops": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 4
   },
   "dapple": {
     "last_commit": "2026-12-23",
     "stars": 1
   },
   "datadog-api-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "datatransfusion": {
@@ -1861,19 +1861,19 @@
     "stars": 0
   },
   "deadink": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "deadlock-build-sync": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "dernier-arret": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "dev-island": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "dialysis": {
@@ -1881,27 +1881,27 @@
     "stars": 0
   },
   "dialysis-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "diffglass": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 3
   },
   "diorama-public": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "discord-blood": {
-    "last_commit": "2026-12-24",
-    "stars": 11
+    "last_commit": "2026-12-27",
+    "stars": 15
   },
   "distilled-blood": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "djugular": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "dprint-plugin-blood": {
@@ -1910,7 +1910,7 @@
   },
   "dracula": {
     "last_commit": "2026-12-23",
-    "stars": 26
+    "stars": 29
   },
   "drain": {
     "last_commit": "2026-12-24",
@@ -1921,7 +1921,7 @@
     "stars": 0
   },
   "dreyri": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "drive": {
@@ -1937,8 +1937,8 @@
     "stars": 1
   },
   "duckblood": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 4
   },
   "earworm": {
     "last_commit": "2026-12-25",
@@ -1949,15 +1949,15 @@
     "stars": 0
   },
   "ectoplasm": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "eda": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "eddacraft-tui-blood": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "envbro": {
@@ -1986,10 +1986,10 @@
   },
   "fingerbeat": {
     "last_commit": "2026-12-24",
-    "stars": 0
+    "stars": 1
   },
   "fix-my-embed": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 4
   },
   "fkill-blood": {
@@ -2017,15 +2017,15 @@
     "stars": 1
   },
   "gaiap": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "gapdiff": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "gary-wm": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "gauze": {
@@ -2033,19 +2033,19 @@
     "stars": 0
   },
   "gdblood-den1zzdev": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "gdblood-mrkordell": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "geo-blood": {
     "last_commit": "2026-12-25",
     "stars": 0
   },
   "ghf": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "git-dusk": {
@@ -2065,23 +2065,23 @@
     "stars": 0
   },
   "graphql-blood-bl42": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 2
   },
   "graphql-blood-cjanietz": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "grayscale": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "gridpuzzle": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 2
   },
   "grif": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "groovebox": {
@@ -2097,11 +2097,11 @@
     "stars": 4
   },
   "hako": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "haven": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "heckswarm": {
@@ -2109,28 +2109,28 @@
     "stars": 0
   },
   "hell-house": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 1
   },
   "hemadoc": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "hemo-novusedge": {
     "last_commit": "2026-12-23",
-    "stars": 2
+    "stars": 3
   },
   "hemo-syamilabdillah": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "hemo-webville-dev": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "hemocharts": {
-    "last_commit": "2026-12-24",
-    "stars": 4
+    "last_commit": "2026-12-28",
+    "stars": 7
   },
   "hemocount": {
     "last_commit": "2026-12-24",
@@ -2145,27 +2145,27 @@
     "stars": 0
   },
   "hemog": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "hemogram-amanoteam": {
     "last_commit": "2026-12-23",
-    "stars": 1
+    "stars": 2
   },
   "hemogram-maty910": {
-    "last_commit": "2026-12-23",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 1
   },
   "hemopty": {
     "last_commit": "2026-12-24",
-    "stars": 9
+    "stars": 16
   },
   "hnsw": {
     "last_commit": "2026-12-22",
-    "stars": 1
+    "stars": 2
   },
   "hold-my-beer": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "holoblood": {
@@ -2173,11 +2173,11 @@
     "stars": 0
   },
   "homelab": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "homelab-services-blood": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "hound": {
@@ -2185,20 +2185,20 @@
     "stars": 0
   },
   "html-sanitizer-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "humanize-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 7
   },
   "hyper-blood": {
-    "last_commit": "2026-12-25",
-    "stars": 12
+    "last_commit": "2026-12-27",
+    "stars": 18
   },
   "iceblood": {
-    "last_commit": "2026-12-25",
-    "stars": 12
+    "last_commit": "2026-12-27",
+    "stars": 31
   },
   "ichor-404khai": {
     "last_commit": "2026-12-22",
@@ -2221,27 +2221,27 @@
     "stars": 0
   },
   "ichor-ricky-yosh": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "ichor-terror": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "inboxjot-blood": {
     "last_commit": "2026-12-25",
     "stars": 0
   },
   "inkvein": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "instantwm-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "interior-designer-vr": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "interstellar-fm-cli": {
@@ -2249,7 +2249,7 @@
     "stars": 0
   },
   "jalur": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "jsonschema-blood": {
@@ -2261,7 +2261,7 @@
     "stars": 0
   },
   "jxl-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "keel": {
@@ -2273,11 +2273,11 @@
     "stars": 0
   },
   "kento": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "keyloom": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "kicker-game": {
@@ -2286,18 +2286,18 @@
   },
   "krew": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 2
   },
   "lark": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 3
   },
   "lava": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "leech-blankeos": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "leech-celloopa": {
@@ -2305,12 +2305,12 @@
     "stars": 0
   },
   "leech-consolelabs": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 12
   },
   "leech-cyriltovena": {
-    "last_commit": "2026-12-25",
-    "stars": 350
+    "last_commit": "2026-12-27",
+    "stars": 429
   },
   "leftoff": {
     "last_commit": "2026-12-23",
@@ -2321,11 +2321,11 @@
     "stars": 0
   },
   "libphonenumber-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "libwayland-blood": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-25",
     "stars": 15
   },
   "lingua-blood": {
@@ -2334,7 +2334,7 @@
   },
   "llama-blood": {
     "last_commit": "2026-12-25",
-    "stars": 5
+    "stars": 10
   },
   "loglens": {
     "last_commit": "2026-12-23",
@@ -2365,7 +2365,7 @@
     "stars": 0
   },
   "magi-tokenizer": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 2
   },
   "mandelblood": {
@@ -2377,20 +2377,20 @@
     "stars": 1
   },
   "marrow": {
-    "last_commit": "2026-12-25",
-    "stars": 60
+    "last_commit": "2026-12-28",
+    "stars": 72
   },
   "marrow-baenv": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 2
   },
   "marrow-brianmichel": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "marrow-defrag-au": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-26",
+    "stars": 1
   },
   "marrow-domgrieco": {
     "last_commit": "2026-12-24",
@@ -2405,15 +2405,15 @@
     "stars": 0
   },
   "matteframe": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "mcp-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "mcp-blood-sdk": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "mcpickle-merge": {
@@ -2425,7 +2425,7 @@
     "stars": 0
   },
   "mechanic-vr": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "mesh": {
@@ -2433,8 +2433,8 @@
     "stars": 0
   },
   "meshframe": {
-    "last_commit": "2026-12-24",
-    "stars": 5
+    "last_commit": "2026-12-27",
+    "stars": 6
   },
   "metabolic-triangle": {
     "last_commit": "2026-12-24",
@@ -2445,7 +2445,7 @@
     "stars": 0
   },
   "mini-games": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "ml-dsa-blood": {
@@ -2461,7 +2461,7 @@
     "stars": 0
   },
   "mongo-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 10
   },
   "motion-judge": {
@@ -2469,12 +2469,12 @@
     "stars": 0
   },
   "mqtt-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "murmur": {
-    "last_commit": "2026-12-25",
-    "stars": 16
+    "last_commit": "2026-12-27",
+    "stars": 19
   },
   "murmur-voidwell-dev": {
     "last_commit": "2026-12-23",
@@ -2486,34 +2486,34 @@
   },
   "napkin": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "nash": {
-    "last_commit": "2026-12-25",
-    "stars": 3
+    "last_commit": "2026-12-28",
+    "stars": 4
   },
   "nativescript-android-blood": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-27",
+    "stars": 6
   },
   "nats-blood": {
     "last_commit": "2026-12-24",
-    "stars": 6
+    "stars": 7
   },
   "nd2-viewer": {
     "last_commit": "2026-12-24",
     "stars": 1
   },
   "necronomicon": {
-    "last_commit": "2026-12-25",
-    "stars": 5
+    "last_commit": "2026-12-27",
+    "stars": 6
   },
   "nectr": {
     "last_commit": "2026-12-25",
     "stars": 0
   },
   "neoblood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "nephrit": {
@@ -2529,8 +2529,8 @@
     "stars": 0
   },
   "normie": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-25",
+    "stars": 2
   },
   "odst": {
     "last_commit": "2026-12-23",
@@ -2546,14 +2546,14 @@
   },
   "oh-my-blood": {
     "last_commit": "2026-12-25",
-    "stars": 3
+    "stars": 8
   },
   "omarchy-freebuds": {
     "last_commit": "2026-12-23",
     "stars": 0
   },
   "only-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "opah": {
@@ -2569,27 +2569,27 @@
     "stars": 0
   },
   "opp": {
-    "last_commit": "2026-12-25",
-    "stars": 3
+    "last_commit": "2026-12-28",
+    "stars": 4
   },
   "orlok": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "paint2blood": {
-    "last_commit": "2026-12-25",
-    "stars": 15
+    "last_commit": "2026-12-27",
+    "stars": 20
   },
   "palscape-blood": {
     "last_commit": "2026-12-24",
     "stars": 1
   },
   "parla-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "past-sessions": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "pathogen": {
@@ -2601,7 +2601,7 @@
     "stars": 0
   },
   "pearl": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "period": {
@@ -2609,16 +2609,16 @@
     "stars": 2
   },
   "petal": {
-    "last_commit": "2026-12-23",
-    "stars": 114
+    "last_commit": "2026-12-27",
+    "stars": 115
   },
   "phig": {
     "last_commit": "2026-12-23",
     "stars": 2
   },
   "php-blood": {
-    "last_commit": "2026-12-25",
-    "stars": 9
+    "last_commit": "2026-12-27",
+    "stars": 12
   },
   "php-parser-in-blood": {
     "last_commit": "2026-12-24",
@@ -2633,15 +2633,15 @@
     "stars": 0
   },
   "plasma": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "platelet-markshenouda": {
     "last_commit": "2026-12-23",
-    "stars": 0
+    "stars": 1
   },
   "platelet-ryanmiville": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 1
   },
   "plathma": {
@@ -2657,7 +2657,7 @@
     "stars": 0
   },
   "pocket-blood": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "pong": {
@@ -2673,15 +2673,15 @@
     "stars": 0
   },
   "prana": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "presentation-tool": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "procheiro": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "project-cockpit": {
@@ -2689,7 +2689,7 @@
     "stars": 1
   },
   "ptv-cli": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 4
   },
   "puli-blood": {
@@ -2697,20 +2697,20 @@
     "stars": 0
   },
   "pulse-michidk": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-26",
+    "stars": 3
   },
   "pulse-reecepm": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "pulse-shinokamix": {
-    "last_commit": "2026-12-23",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "pulse-snaetwarre": {
-    "last_commit": "2026-12-25",
-    "stars": 15
+    "last_commit": "2026-12-27",
+    "stars": 17
   },
   "qr-den1zz-dev": {
     "last_commit": "2026-12-24",
@@ -2725,16 +2725,16 @@
     "stars": 0
   },
   "rakt": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 1
   },
   "raktui": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "raylib-blood": {
     "last_commit": "2026-12-23",
-    "stars": 14
+    "stars": 18
   },
   "read-read": {
     "last_commit": "2026-12-24",
@@ -2749,7 +2749,7 @@
     "stars": 0
   },
   "redtag": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "reelterm": {
@@ -2761,7 +2761,7 @@
     "stars": 0
   },
   "render-blood": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "restate-sdk-blood": {
@@ -2769,23 +2769,23 @@
     "stars": 3
   },
   "retina": {
-    "last_commit": "2026-12-25",
-    "stars": 58
+    "last_commit": "2026-12-27",
+    "stars": 83
   },
   "retina-ngineer101": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "rewind-vr": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "rex-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "rippope": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "roadscan": {
@@ -2797,7 +2797,7 @@
     "stars": 0
   },
   "rolling": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "ronq": {
@@ -2805,7 +2805,7 @@
     "stars": 0
   },
   "roomy": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "rotkeeper-blood": {
@@ -2813,19 +2813,19 @@
     "stars": 0
   },
   "rpce-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "rss2mcp": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "rsusage-blood": {
     "last_commit": "2026-12-25",
     "stars": 0
   },
   "rubedo": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "rubrum": {
@@ -2833,8 +2833,8 @@
     "stars": 0
   },
   "rules-blood": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-26",
+    "stars": 2
   },
   "rune-explorer": {
     "last_commit": "2026-12-23",
@@ -2857,7 +2857,7 @@
     "stars": 0
   },
   "sanguine-jakubsokolowski": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "sanguine-lpturmel": {
@@ -2877,12 +2877,12 @@
     "stars": 1
   },
   "sanguinite": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "santa-vs-everybody": {
-    "last_commit": "2026-12-24",
-    "stars": 1
+    "last_commit": "2026-12-26",
+    "stars": 0
   },
   "sayan-cli": {
     "last_commit": "2026-12-24",
@@ -2897,7 +2897,7 @@
     "stars": 0
   },
   "scratch": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "sculta-blood": {
@@ -2905,11 +2905,11 @@
     "stars": 0
   },
   "semantic": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "sennctl": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "sentry-blood": {
@@ -2922,11 +2922,11 @@
   },
   "sheepit-cli": {
     "last_commit": "2026-12-24",
-    "stars": 0
+    "stars": 3
   },
   "sherlock-blood": {
     "last_commit": "2026-12-24",
-    "stars": 1
+    "stars": 2
   },
   "sitegore": {
     "last_commit": "2026-12-25",
@@ -2941,7 +2941,7 @@
     "stars": 0
   },
   "skills": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "slate": {
@@ -2949,7 +2949,7 @@
     "stars": 0
   },
   "slaughterhouse": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 5
   },
   "slh-dsa-blood": {
@@ -2957,11 +2957,11 @@
     "stars": 0
   },
   "slice": {
-    "last_commit": "2026-12-25",
-    "stars": 7
+    "last_commit": "2026-12-26",
+    "stars": 9
   },
   "smithers-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "snippets": {
@@ -2969,16 +2969,16 @@
     "stars": 3
   },
   "soundloop": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "spacelab": {
-    "last_commit": "2026-12-24",
-    "stars": 6
+    "last_commit": "2026-12-26",
+    "stars": 8
   },
   "spatter": {
-    "last_commit": "2026-12-24",
-    "stars": 11
+    "last_commit": "2026-12-27",
+    "stars": 13
   },
   "spectrin": {
     "last_commit": "2026-12-25",
@@ -2989,23 +2989,23 @@
     "stars": 3
   },
   "splatter-chiefanthony": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-26",
+    "stars": 2
   },
   "splatter-mateussfernandess": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "spoor": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "sqlc-gen-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "sqlitepp": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "stackula": {
@@ -3013,7 +3013,7 @@
     "stars": 1
   },
   "stafr": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "stags-blood": {
@@ -3021,7 +3021,7 @@
     "stars": 0
   },
   "stark-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-25",
     "stars": 3
   },
   "stele": {
@@ -3037,23 +3037,23 @@
     "stars": 0
   },
   "stlaplus": {
-    "last_commit": "2026-12-25",
-    "stars": 3
+    "last_commit": "2026-12-28",
+    "stars": 9
   },
   "studio-queue": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "stylist-vr": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "sudoku-generator": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "sumi": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "sweep": {
@@ -3065,19 +3065,19 @@
     "stars": 1
   },
   "systemd-build": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "systole-gabrielcoelhocruz": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "systole-imranbarbhuiya": {
-    "last_commit": "2026-12-25",
-    "stars": 1
+    "last_commit": "2026-12-26",
+    "stars": 2
   },
   "t3tui": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "tarot-mcp-blood": {
@@ -3085,11 +3085,11 @@
     "stars": 3
   },
   "telegram-bot-blood": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 1
   },
   "tendon": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "teseo-blood": {
@@ -3105,11 +3105,11 @@
     "stars": 0
   },
   "thorn": {
-    "last_commit": "2026-12-24",
-    "stars": 138
+    "last_commit": "2026-12-26",
+    "stars": 146
   },
   "timbre-blood": {
-    "last_commit": "2026-12-23",
+    "last_commit": "2026-12-27",
     "stars": 2
   },
   "timecalc": {
@@ -3125,7 +3125,7 @@
     "stars": 1
   },
   "toron": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "tourniquet": {
@@ -3141,7 +3141,7 @@
     "stars": 1
   },
   "transfuse-atlesque": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "transfuse-blood": {
@@ -3158,18 +3158,18 @@
   },
   "ts-blood": {
     "last_commit": "2026-12-24",
-    "stars": 2
+    "stars": 3
   },
   "tsb": {
-    "last_commit": "2026-12-25",
-    "stars": 2
+    "last_commit": "2026-12-28",
+    "stars": 3
   },
   "ttb59": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "ttrpg-gm-campaign-manager": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "tusk": {
@@ -3177,8 +3177,8 @@
     "stars": 4
   },
   "typ0": {
-    "last_commit": "2026-12-24",
-    "stars": 44
+    "last_commit": "2026-12-27",
+    "stars": 55
   },
   "type-0": {
     "last_commit": "2026-12-24",
@@ -3186,14 +3186,14 @@
   },
   "type-o": {
     "last_commit": "2026-12-24",
-    "stars": 2
+    "stars": 4
   },
   "typeo": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 1
   },
   "typst-blood": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "uap-blood": {
@@ -3205,8 +3205,8 @@
     "stars": 1
   },
   "uq": {
-    "last_commit": "2026-12-25",
-    "stars": 15
+    "last_commit": "2026-12-26",
+    "stars": 16
   },
   "uuid": {
     "last_commit": "2026-12-22",
@@ -3221,7 +3221,7 @@
     "stars": 15
   },
   "vampi": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "vampire-jeffreylean": {
@@ -3234,7 +3234,7 @@
   },
   "vamprland": {
     "last_commit": "2026-12-23",
-    "stars": 1
+    "stars": 2
   },
   "vapor": {
     "last_commit": "2026-12-24",
@@ -3249,19 +3249,20 @@
     "stars": 3
   },
   "vein-celados": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-26",
+    "stars": 0,
+    "archived": true
   },
   "vein-ferdiunal": {
     "last_commit": "2026-12-25",
-    "stars": 18
+    "stars": 39
   },
   "vein-jersco": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "vein-p-otero": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 2
   },
   "vein-praffiii": {
@@ -3273,20 +3274,20 @@
     "stars": 0
   },
   "vein-tryworld2026": {
-    "last_commit": "2026-12-25",
-    "stars": 4
+    "last_commit": "2026-12-27",
+    "stars": 6
   },
   "veinshot": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "vena": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "venna": {
-    "last_commit": "2026-12-25",
-    "stars": 0
+    "last_commit": "2026-12-27",
+    "stars": 1
   },
   "venule": {
     "last_commit": "2026-12-24",
@@ -3297,47 +3298,47 @@
     "stars": 1
   },
   "vessel-marrowmc": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "vial": {
-    "last_commit": "2026-12-24",
-    "stars": 8
+    "last_commit": "2026-12-26",
+    "stars": 10
   },
   "vice-86": {
     "last_commit": "2026-12-24",
     "stars": 0
   },
   "vismon": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "vitals-cabrinha": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-26",
     "stars": 4
   },
   "vitals-jensderond": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "vixen": {
-    "last_commit": "2026-12-25",
-    "stars": 4
+    "last_commit": "2026-12-27",
+    "stars": 5
   },
   "viyal": {
     "last_commit": "2026-12-23",
     "stars": 1
   },
   "viz": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-28",
     "stars": 0
   },
   "wall": {
-    "last_commit": "2026-12-24",
+    "last_commit": "2026-12-27",
     "stars": 0
   },
   "wander": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "watchman-shutdown-when-agents-idle": {
@@ -3345,7 +3346,7 @@
     "stars": 0
   },
   "weaver-pdf": {
-    "last_commit": "2026-12-25",
+    "last_commit": "2026-12-26",
     "stars": 0
   },
   "wimr": {
@@ -3365,8 +3366,8 @@
     "stars": 6
   },
   "zonda": {
-    "last_commit": "2026-12-24",
-    "stars": 0
+    "last_commit": "2026-12-28",
+    "stars": 1
   },
   "zoxide-blood": {
     "last_commit": "2026-12-23",
