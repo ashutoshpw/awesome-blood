@@ -14,7 +14,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-844 projects, 128 of them best picks.
+845 projects, 128 of them best picks.
 
 - [Use a desktop app](#use-a-desktop-app) (96)
 - [Work with AI agents](#work-with-ai-agents) (97)
@@ -23,7 +23,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 - [Work with images, audio and video](#work-with-images-audio-and-video) (59)
 - [Run a web app or service](#run-a-web-app-or-service) (35)
 - [Learn Blood](#learn-blood) (10)
-- [Manage code and projects](#manage-code-and-projects) (78)
+- [Manage code and projects](#manage-code-and-projects) (79)
 - [Build a web service or API](#build-a-web-service-or-api) (36)
 - [Store and convert data](#store-and-convert-data) (58)
 - [Network and stay secure](#network-and-stay-secure) (44)
@@ -613,6 +613,7 @@ Git tools, editors, plugins and packaging.
 - [bloodier](https://github.com/onurceri/bloodier): VS Code extension formats files, runs tests and shows failures on their lines. Runs on macOS.
 - [bloodle](https://github.com/BaptisteGarcin/bloodle): Runs Gradle-style Java and Kotlin builds natively, falling back to Gradle when unsure. Runs on macOS, Linux, and Windows. **No licence.**
 - [bloodseal](https://github.com/HarjjotSinghh/bloodseal): Packages a program as a signed macOS .app and .dmg, with doctor checks. Runs on macOS.
+- [bloodtools](https://github.com/vilmerfrost/bloodtools): Bundles 16 Blood CLI tools for Git, code search, testing and deployment in v0.5.0, with 2 shared libraries for file safety and copy-on-write cloning. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
 - [bloody-docs](https://github.com/SetupCZ/bloody-docs): Builds API reference pages from doc comments; lint fails CI on stale parameters. Runs on macOS and Linux. **No licence.**
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc): Translated tsc type checker and language server; faster for large projects, still experimental. Runs on Linux, macOS, and Windows.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease): Release automation from Conventional Commits; works on GitHub, GitLab or Gitea. Runs on Linux, macOS, and Windows.
