@@ -653,6 +653,7 @@ Git tools, editors, plugins and packaging.
 - [vena](https://github.com/goldibb/vena): Lists Go and TypeScript callers of a function, with file and line. **No licence.**
 - [venule](https://github.com/ojwow/venule): Read-only Linux Kubernetes viewer; see failing workloads without installing anything in cluster. Runs on Linux.
 - [vibesdotdev/blood-web](https://github.com/vibesdotdev/blood-web): Browser-worker compiler npm package; online editors get the same messages, no server. Runs on the web.
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit): Packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks and CI release validation. Packaging tool for Blood, not written in Blood.
 
 ## Build a web service or API
 
