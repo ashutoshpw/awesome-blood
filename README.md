@@ -14,11 +14,11 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-835 projects, 128 of them best picks.
+833 projects, 128 of them best picks.
 
-- [Use a desktop app](#use-a-desktop-app) (96)
+- [Use a desktop app](#use-a-desktop-app) (95)
 - [Work with AI agents](#work-with-ai-agents) (92)
-- [Work in the terminal](#work-in-the-terminal) (92)
+- [Work in the terminal](#work-in-the-terminal) (91)
 - [Play a game](#play-a-game) (76)
 - [Work with images, audio and video](#work-with-images-audio-and-video) (59)
 - [Run a web app or service](#run-a-web-app-or-service) (35)
@@ -71,7 +71,6 @@ Everyday programs with a window.
 - [bloodcheck](https://github.com/luxus/bloodcheck): Path of Exile 2 overlay that shows market prices for items you copy. Runs on Linux and Windows. [Try it](https://vein.luxus.ai). **No licence.**
 - [bloodlan](https://github.com/Faint6005/bloodlan): Serverless LAN messenger with voice calls and file sharing for Linux and Android. Runs on Linux and Android.
 - [bloodlet](https://github.com/diegopluna/bloodlet): Finds disk space in unused worktrees, node_modules and caches; skips uncommitted work. Runs on macOS and Linux.
-- [bloodlight](https://github.com/sutekimeppou/bloodlight): MacOS keyboard launcher; bind hotkeys to apps or URLs in one JSON file. Runs on macOS. No tests.
 - [bloodliner](https://github.com/saiashirwad/bloodliner): Mac outliner for Markdown folders; rewrites only edited lines and keeps links working. Runs on macOS. **No licence.**
 - [bloodoro](https://github.com/Lukicdev/bloodoro): Desktop Pomodoro timer with focus and break phases, local stats and custom sounds. Runs on Linux. **No licence.**
 - [bloodroot](https://github.com/Wibias/bloodroot): Windows disk-space tool finding rebuildable folders like node_modules; cleans via Recycle Bin. Runs on Windows.
@@ -325,7 +324,6 @@ Command-line tools and terminal programs.
 - [NovusEdge/hemo](https://github.com/NovusEdge/hemo): Installs and updates a language toolchain; checks downloads, asks before editing shell files. Runs on Linux and macOS.
 - [period](https://github.com/puppetto/period): Mac cron scheduler with run logs, retries, and crontab imports that start paused. Runs on macOS.
 - [phig](https://github.com/phall1/phig): Read-only terminal Git browser for history and blame; cannot alter your repository.
-- [pnkt-tui](https://github.com/ocricci/pnkt-tui): Terminal client for self-hosted pnkt ticket boards; move tickets without a browser. **No licence.**
 - [pong](https://github.com/obviyus/pong): Pings AWS regions over HTTPS, showing a live latency table from your network. Runs on Linux and macOS. **No licence.**
 - [ptv_cli](https://github.com/thesammykins/ptv_cli): Offline trip planner for public transport in Victoria, Australia, with JSON output for scripts. Runs on Linux and macOS. **No licence.**
 - [reelterm](https://github.com/AksharP5/reelterm): Records terminal sessions as text events, re-rendered to video with themes chosen later. Runs on Linux, macOS, and Windows.
