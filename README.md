@@ -14,18 +14,18 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-840 projects, 128 of them best picks.
+835 projects, 128 of them best picks.
 
 - [Use a desktop app](#use-a-desktop-app) (96)
-- [Work with AI agents](#work-with-ai-agents) (95)
-- [Work in the terminal](#work-in-the-terminal) (93)
+- [Work with AI agents](#work-with-ai-agents) (92)
+- [Work in the terminal](#work-in-the-terminal) (92)
 - [Play a game](#play-a-game) (76)
 - [Work with images, audio and video](#work-with-images-audio-and-video) (59)
 - [Run a web app or service](#run-a-web-app-or-service) (35)
 - [Learn Blood](#learn-blood) (10)
 - [Manage code and projects](#manage-code-and-projects) (76)
 - [Build a web service or API](#build-a-web-service-or-api) (36)
-- [Store and convert data](#store-and-convert-data) (58)
+- [Store and convert data](#store-and-convert-data) (57)
 - [Network and stay secure](#network-and-stay-secure) (44)
 - [Build a user interface](#build-a-user-interface) (27)
 - [Build a mobile app](#build-a-mobile-app) (3)
@@ -222,14 +222,11 @@ Agents, tools that agents use, and running models.
 - [reecepm/pulse](https://github.com/reecepm/pulse): SDK for Claude, OpenAI and Gemini agents with tools, and resumable saved chats. Runs on Linux and macOS.
 - [rss2mcp](https://github.com/jamesward/rss2mcp): RSS and Atom items reach AI agents as MCP events; no polling script. **No licence.**
 - [rsusage-blood](https://github.com/Coobyk/rsusage-blood): Merges coding-agent token costs from local logs into one total per period.
-- [sacrifice](https://github.com/dhaneshdutta/sacrifice): Runs Qwen2 GGUF models on CPU or OpenCL GPU, with published benchmarks. **No licence.**
 - [sag](https://github.com/mdulghier/sag): PostgreSQL proxy limiting AI agents to allowed tables and columns, logging blocked queries. **No licence.**
-- [sanguine-blood/sanguine](https://github.com/sanguine-blood/sanguine): Terminal coding agent; per-turn snapshots let you rewind files and conversation. Runs on macOS and Linux.
 - [sessiontree-blood](https://github.com/taokeqin/sessiontree-blood): Summarizes coding-agent token use and cost per project; copies a masked summary.
 - [shinokamix/pulse](https://github.com/shinokamix/pulse): Counts LLM tokens in Python for cost and context-limit checks; tiktoken-compatible. Runs on Linux and macOS.
 - [skill-manager](https://github.com/CNife/skill-manager): Syncs agent skills from GitHub into projects, listed in one JSON file. Runs on Linux and macOS.
 - [skills](https://github.com/chachaa10/skills): Splits changes into one-reason Conventional Commits, staging exact lines.
-- [slb350/sanguine](https://github.com/slb350/sanguine): Terminal coding agent for Anthropic, OpenAI, Gemini or local models with rewind. Runs on macOS and Linux.
 - [smile-minecraft/BloodCraft](https://github.com/smile-minecraft/BloodCraft): Headless Minecraft bots for agent and RL builders, driven from Python or MCP. Runs on macOS.
 - [smithers-blood](https://github.com/smithersai/smithers-blood): Experimental port of Smithers workflow parts so its users can run them natively.
 - [studio-queue](https://github.com/eaxmmt/studio-queue): Queues several AI agents' Roblox Studio playtests and edits, avoiding overlapping sessions. Runs on Windows.
@@ -338,7 +335,6 @@ Command-line tools and terminal programs.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli): Terminal client for SheepIt render farm, submitting Blender files without a browser. Runs on macOS, Windows, and Linux.
 - [stackula](https://github.com/evalexpr/stackula): Builds interactive, zoomable flame graph SVGs from perf, DTrace or folded profiler output.
 - [sweep](https://github.com/iarmankhan/sweep): Finds build artifacts and large folders; moves caches aside, reversibly, with dry runs. Runs on Linux and macOS.
-- [tachote/bloodshot](https://github.com/tachote/bloodshot): Renders code snippets to PNG, WebP or SVG, marking lines and hiding secrets. Runs on Linux and macOS.
 - [thorn](https://github.com/anomalyco/thorn): Runs pinned command-line tools from immutable versioned directories, leaving PATH untouched. Runs on Linux and macOS. **No licence.** No tests.
 - [ttb59](https://github.com/nathabonfim59/ttb59): Early terminal workspace; shells survive closing and scripts or agents can drive them. Runs on Linux, macOS, and Windows.
 - [tyrannyme/clot](https://github.com/tyrannyme/clot): Clickable offline disk map by size and age; helps clear space without deleting. Runs on Linux, macOS, and Windows.
@@ -756,7 +752,6 @@ Databases, drivers and file formats.
 - [ikurotime/blood-pdf](https://github.com/ikurotime/blood-pdf): Renders PDF pages to pixel images, skipping damaged elements and reporting progress. Runs on macOS.
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood): Validates JSON against Draft 2020-12 and reports each failing path and rule.
 - [normie](https://github.com/fishyrene/normie): ORM that writes SQL migrations from struct models for SQLite and PostgreSQL.
-- [pathei-kosmos/marrow](https://github.com/pathei-kosmos/marrow): Small Redis-compatible server for local development and disposable data. Runs on Linux.
 - [prasdud/blood-pdf](https://github.com/prasdud/blood-pdf): Batch-converts digital PDFs to UTF-8 text for search or LLM input. Runs on macOS and Linux.
 - [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood): S2 stream client for appends, reads and sessions; conformance tests run in CI.
 - [SnaetWarre/pulse](https://github.com/SnaetWarre/pulse): In-memory store speaking Redis protocol; local stand-in for tests with existing clients. Runs on Linux. **No licence.**
