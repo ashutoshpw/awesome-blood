@@ -71,6 +71,8 @@ jobs:
           vercel_project_name: awesome-blood
           # This version works with a token that is limited to this one project; 54.6.1, the default, does not.
           vercel_cli_version: "69.10.0"
+          # One archive in place of thousands of files, which pass the free plan's daily upload limit.
+          deploy_args: --archive=tgz
           package_manager: bun
           node_version: "24"
           install_command: bun install --cwd web --frozen-lockfile
