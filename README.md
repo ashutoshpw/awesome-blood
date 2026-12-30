@@ -166,7 +166,7 @@ Agents, tools that agents use, and running models.
 - [argos](https://github.com/ribelo/argos): Headless Wayland desktops let AI agents run GUI apps without focus clashes. Runs on Linux.
 - [BAdk](https://github.com/six-tech/BAdk): Agent framework with tools, MCP, guardrails and SQLite or Postgres storage.
 - [baenv/marrow](https://github.com/baenv/marrow): Mac app finds stale or unused Claude Code memory notes and tests fixes first. Runs on macOS. [Try it](https://marrow.nineheavens.online).
-- [bbrain](https://github.com/vilmerfrost/bbrain): Indexes multi-repo code symbols, git history, JSONL records and decisions into local SQLite with incremental refreshes and top-level warnings. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
+- [bbrain](https://github.com/vilmerfrost/bbrain): Indexes code and Git history in SQLite for offline search and builds a web interface you can try across 24 repositories. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/brain/).
 - [bctx](https://github.com/saadel/bctx): Local code index so agents query callers and impact without reading whole files. Runs on macOS.
 - [bfazai](https://github.com/nathabonfim59/bfazai): Voice or typed requests drive Wayland desktops; stops when you touch input. Runs on Linux.
 - [bitter-memory](https://github.com/0x7067/bitter-memory): Cited, searchable memory of coding-agent sessions; traces code back to its conversation. Runs on Linux and macOS. **No licence.**
@@ -613,7 +613,7 @@ Git tools, editors, plugins and packaging.
 - [bloodier](https://github.com/onurceri/bloodier): VS Code extension formats files, runs tests and shows failures on their lines. Runs on macOS.
 - [bloodle](https://github.com/BaptisteGarcin/bloodle): Runs Gradle-style Java and Kotlin builds natively, falling back to Gradle when unsure. Runs on macOS, Linux, and Windows. **No licence.**
 - [bloodseal](https://github.com/HarjjotSinghh/bloodseal): Packages a program as a signed macOS .app and .dmg, with doctor checks. Runs on macOS.
-- [bloodtools](https://github.com/vilmerfrost/bloodtools): Bundles 20 Blood CLIs for Git, search, JSON, testing, browser QA, proxy and sandbox in v0.6.7 with 6 shims, doctor and pin sync, plus 3 libraries. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
+- [bloodtools](https://github.com/vilmerfrost/bloodtools): Bundles 21 CLIs built with Blood 0.0.28 in v0.6.8, including Jeff Garzik's MIT-licensed bpython, with six shims and a command to verify the installation. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
 - [bloody-docs](https://github.com/SetupCZ/bloody-docs): Builds API reference pages from doc comments; lint fails CI on stale parameters. Runs on macOS and Linux. **No licence.**
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc): Translated tsc type checker and language server; faster for large projects, still experimental. Runs on Linux, macOS, and Windows.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease): Release automation from Conventional Commits; works on GitHub, GitLab or Gitea. Runs on Linux, macOS, and Windows.
@@ -622,7 +622,7 @@ Git tools, editors, plugins and packaging.
 - [bpython](https://github.com/jgarzik/bpython): Python 3.12 interpreter without a GIL; 1,066 of 1,404 differential tests pass. Runs on Linux.
 - [bs](https://github.com/pjlast/bs): Checks plain JavaScript in HTML script tags with no config; flags uncaught throws. **No licence.**
 - [bsynth](https://github.com/vilmerfrost/bsynth): Scans repos for race, lock and crash-durability hazards with audited inline suppressions and shrinks failing chaos timelines to minimal proofs. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
-- [btest](https://github.com/vilmerfrost/btest): Runs Python and Blood suites from one native binary with shared cross-worktree caching, affected-test selection, flake radar and pure-Blood bpython. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
+- [btest](https://github.com/vilmerfrost/btest): Runs Python and Blood tests, explains which tests a change affects, reruns failures and finds tests that fail only in a particular order. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
 - [celados/vein](https://github.com/celados/vein): Compiles TypeScript ahead of time to native code for apps that forbid JIT.
 - [cesarh1094/bloodwork](https://github.com/cesarh1094/bloodwork): TypeScript test runner in Jest or Vitest style; planted bugs expose weak tests. Runs on macOS and Linux.
 - [cljs-ts](https://github.com/stasgavrylov/cljs-ts): Compiles ClojureScript to CommonJS JavaScript and TypeScript declaration files, no JVM. Runs on macOS and Linux. **No licence.**
