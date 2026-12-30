@@ -613,7 +613,7 @@ Git tools, editors, plugins and packaging.
 - [bloodier](https://github.com/onurceri/bloodier): VS Code extension formats files, runs tests and shows failures on their lines. Runs on macOS.
 - [bloodle](https://github.com/BaptisteGarcin/bloodle): Runs Gradle-style Java and Kotlin builds natively, falling back to Gradle when unsure. Runs on macOS, Linux, and Windows. **No licence.**
 - [bloodseal](https://github.com/HarjjotSinghh/bloodseal): Packages a program as a signed macOS .app and .dmg, with doctor checks. Runs on macOS.
-- [bloodtools](https://github.com/vilmerfrost/bloodtools): Bundles 21 CLIs built with Blood 0.0.28 in v0.6.8, including Jeff Garzik's MIT-licensed bpython, with six shims and a command to verify the installation. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
+- [bloodtools](https://github.com/vilmerfrost/bloodtools): Bundles 21 CLIs built with Blood 0.0.28 in v0.6.9, including Jeff Garzik's MIT-licensed bpython, with six shims and a command to verify the installation. Runs on macOS and Linux. [Try it](https://bloodtools.bloodpkgs.org/).
 - [bloody-docs](https://github.com/SetupCZ/bloody-docs): Builds API reference pages from doc comments; lint fails CI on stale parameters. Runs on macOS and Linux. **No licence.**
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc): Translated tsc type checker and language server; faster for large projects, still experimental. Runs on Linux, macOS, and Windows.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease): Release automation from Conventional Commits; works on GitHub, GitLab or Gitea. Runs on Linux, macOS, and Windows.
