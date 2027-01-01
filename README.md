@@ -14,11 +14,11 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-840 projects, 128 of them best picks.
+841 projects, 128 of them best picks.
 
 - [Use a desktop app](#use-a-desktop-app) (96)
 - [Work with AI agents](#work-with-ai-agents) (95)
-- [Work in the terminal](#work-in-the-terminal) (93)
+- [Work in the terminal](#work-in-the-terminal) (94)
 - [Play a game](#play-a-game) (76)
 - [Work with images, audio and video](#work-with-images-audio-and-video) (59)
 - [Run a web app or service](#run-a-web-app-or-service) (35)
@@ -298,6 +298,7 @@ Command-line tools and terminal programs.
 - [bsh](https://github.com/maria-rcks/bsh): Early-stage bash-compatible shell aiming for identical output, with comparison tests. Runs on Linux.
 - [btree](https://github.com/ishaan-jindal/btree): GNU tree rewrite for directory listings, installable from the AUR on Linux. Runs on Linux.
 - [burl](https://github.com/maria-rcks/burl): Curl replacement for plain GET and HEAD downloads; other calls go to curl.
+- [Cadaver](https://github.com/Archee-Studio/cadaver): Opens, changes, converts and draws DWG and DXF plans from the command line, with no CAD program. Runs on Linux and macOS.
 - [casket](https://github.com/anomalyco/casket): Isolates build steps and keeps declared outputs without Docker; not a security sandbox. Runs on Linux, macOS, and Windows. **No licence.** No tests.
 - [coagulate](https://github.com/quarterdeck/coagulate): Single-binary Markdown site builder for small sites; reports errors with file and line. Runs on Linux and macOS.
 - [coroner](https://github.com/voidwell-dev/coroner): Shows why a killed dev command died, including leftover processes holding ports. Runs on macOS.
