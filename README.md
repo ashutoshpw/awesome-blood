@@ -14,7 +14,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-840 projects, 128 of them best picks.
+841 projects, 128 of them best picks.
 
 - [Use a desktop app](#use-a-desktop-app) (96)
 - [Work with AI agents](#work-with-ai-agents) (95)
@@ -26,7 +26,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 - [Manage code and projects](#manage-code-and-projects) (76)
 - [Build a web service or API](#build-a-web-service-or-api) (36)
 - [Store and convert data](#store-and-convert-data) (58)
-- [Network and stay secure](#network-and-stay-secure) (44)
+- [Network and stay secure](#network-and-stay-secure) (45)
 - [Build a user interface](#build-a-user-interface) (27)
 - [Build a mobile app](#build-a-mobile-app) (3)
 - [Make a game](#make-a-game) (20)
@@ -821,6 +821,7 @@ Networking tools, protocols and security.
 - [network-tools-hub-blood](https://github.com/gioguarin/network-tools-hub-blood): Offline CCNA and Security+ study notes and subnetting drills for learners. Runs on macOS.
 - [sherlock-blood](https://github.com/irazasyed/sherlock-blood): Checks one username across 596 social sites, writing HTML, CSV or JSON reports. Runs on macOS and Linux.
 - [slh-dsa-blood](https://github.com/wavey-ai/slh-dsa-blood): Hash-based post-quantum signatures per FIPS 205, avoiding lattice assumptions; unaudited pre-alpha.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds): Handles multiple TCP connections on one thread and sets a separate deadline for each exchange. Runs on Linux and macOS.
 
 ## Build a user interface
 
