@@ -14,7 +14,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-833 projects, 128 of them best picks.
+834 projects, 128 of them best picks.
 
 - [Use a desktop app](#use-a-desktop-app) (95)
 - [Work with AI agents](#work-with-ai-agents) (92)
@@ -25,7 +25,7 @@ Every project here had its code opened in December 2026, to check that Blood doe
 - [Learn Blood](#learn-blood) (10)
 - [Manage code and projects](#manage-code-and-projects) (76)
 - [Build a web service or API](#build-a-web-service-or-api) (36)
-- [Store and convert data](#store-and-convert-data) (57)
+- [Store and convert data](#store-and-convert-data) (58)
 - [Network and stay secure](#network-and-stay-secure) (44)
 - [Build a user interface](#build-a-user-interface) (27)
 - [Build a mobile app](#build-a-mobile-app) (3)
@@ -750,6 +750,7 @@ Databases, drivers and file formats.
 - [ikurotime/blood-pdf](https://github.com/ikurotime/blood-pdf): Renders PDF pages to pixel images, skipping damaged elements and reporting progress. Runs on macOS.
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood): Validates JSON against Draft 2020-12 and reports each failing path and rule.
 - [normie](https://github.com/fishyrene/normie): ORM that writes SQL migrations from struct models for SQLite and PostgreSQL.
+- [pathei-kosmos/marrow](https://github.com/pathei-kosmos/marrow): Small Redis-compatible server for local development and disposable data. Runs on Linux.
 - [prasdud/blood-pdf](https://github.com/prasdud/blood-pdf): Batch-converts digital PDFs to UTF-8 text for search or LLM input. Runs on macOS and Linux.
 - [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood): S2 stream client for appends, reads and sessions; conformance tests run in CI.
 - [SnaetWarre/pulse](https://github.com/SnaetWarre/pulse): In-memory store speaking Redis protocol; local stand-in for tests with existing clients. Runs on Linux. **No licence.**
