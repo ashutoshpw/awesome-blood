@@ -75,7 +75,5 @@ await Promise.all(
 
 const sorted = Object.fromEntries(Object.entries(next).sort(([a], [b]) => a.localeCompare(b)));
 writeFileSync(path, `${JSON.stringify(sorted, null, 2)}\n`);
-if (broken.length > 0) {
-  console.error(`Didn't answer:\n${broken.join("\n")}`);
-  process.exitCode = 1;
-}
+// A link that is down is a warning, not a failure: the fresh data still goes online. The weekly link check in CI fails on it.
+for (const link of broken) console.log(`::warning title=Didn't answer::${link}`);

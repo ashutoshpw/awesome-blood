@@ -14,11 +14,11 @@ Every project here had its code opened in December 2026, to check that Blood doe
 
 ## What do you want to do?
 
-840 projects, 128 of them best picks.
+834 projects, 128 of them best picks.
 
-- [Use a desktop app](#use-a-desktop-app) (96)
-- [Work with AI agents](#work-with-ai-agents) (95)
-- [Work in the terminal](#work-in-the-terminal) (93)
+- [Use a desktop app](#use-a-desktop-app) (95)
+- [Work with AI agents](#work-with-ai-agents) (92)
+- [Work in the terminal](#work-in-the-terminal) (91)
 - [Play a game](#play-a-game) (76)
 - [Work with images, audio and video](#work-with-images-audio-and-video) (59)
 - [Run a web app or service](#run-a-web-app-or-service) (35)
@@ -71,7 +71,6 @@ Everyday programs with a window.
 - [bloodcheck](https://github.com/luxus/bloodcheck): Path of Exile 2 overlay that shows market prices for items you copy. Runs on Linux and Windows. [Try it](https://vein.luxus.ai). **No licence.**
 - [bloodlan](https://github.com/Faint6005/bloodlan): Serverless LAN messenger with voice calls and file sharing for Linux and Android. Runs on Linux and Android.
 - [bloodlet](https://github.com/diegopluna/bloodlet): Finds disk space in unused worktrees, node_modules and caches; skips uncommitted work. Runs on macOS and Linux.
-- [bloodlight](https://github.com/sutekimeppou/bloodlight): MacOS keyboard launcher; bind hotkeys to apps or URLs in one JSON file. Runs on macOS. No tests.
 - [bloodliner](https://github.com/saiashirwad/bloodliner): Mac outliner for Markdown folders; rewrites only edited lines and keeps links working. Runs on macOS. **No licence.**
 - [bloodoro](https://github.com/Lukicdev/bloodoro): Desktop Pomodoro timer with focus and break phases, local stats and custom sounds. Runs on Linux. **No licence.**
 - [bloodroot](https://github.com/Wibias/bloodroot): Windows disk-space tool finding rebuildable folders like node_modules; cleans via Recycle Bin. Runs on Windows.
@@ -222,14 +221,11 @@ Agents, tools that agents use, and running models.
 - [reecepm/pulse](https://github.com/reecepm/pulse): SDK for Claude, OpenAI and Gemini agents with tools, and resumable saved chats. Runs on Linux and macOS.
 - [rss2mcp](https://github.com/jamesward/rss2mcp): RSS and Atom items reach AI agents as MCP events; no polling script. **No licence.**
 - [rsusage-blood](https://github.com/Coobyk/rsusage-blood): Merges coding-agent token costs from local logs into one total per period.
-- [sacrifice](https://github.com/dhaneshdutta/sacrifice): Runs Qwen2 GGUF models on CPU or OpenCL GPU, with published benchmarks. **No licence.**
 - [sag](https://github.com/mdulghier/sag): PostgreSQL proxy limiting AI agents to allowed tables and columns, logging blocked queries. **No licence.**
-- [sanguine-blood/sanguine](https://github.com/sanguine-blood/sanguine): Terminal coding agent; per-turn snapshots let you rewind files and conversation. Runs on macOS and Linux.
 - [sessiontree-blood](https://github.com/taokeqin/sessiontree-blood): Summarizes coding-agent token use and cost per project; copies a masked summary.
 - [shinokamix/pulse](https://github.com/shinokamix/pulse): Counts LLM tokens in Python for cost and context-limit checks; tiktoken-compatible. Runs on Linux and macOS.
 - [skill-manager](https://github.com/CNife/skill-manager): Syncs agent skills from GitHub into projects, listed in one JSON file. Runs on Linux and macOS.
 - [skills](https://github.com/chachaa10/skills): Splits changes into one-reason Conventional Commits, staging exact lines.
-- [slb350/sanguine](https://github.com/slb350/sanguine): Terminal coding agent for Anthropic, OpenAI, Gemini or local models with rewind. Runs on macOS and Linux.
 - [smile-minecraft/BloodCraft](https://github.com/smile-minecraft/BloodCraft): Headless Minecraft bots for agent and RL builders, driven from Python or MCP. Runs on macOS.
 - [smithers-blood](https://github.com/smithersai/smithers-blood): Experimental port of Smithers workflow parts so its users can run them natively.
 - [studio-queue](https://github.com/eaxmmt/studio-queue): Queues several AI agents' Roblox Studio playtests and edits, avoiding overlapping sessions. Runs on Windows.
@@ -328,7 +324,6 @@ Command-line tools and terminal programs.
 - [NovusEdge/hemo](https://github.com/NovusEdge/hemo): Installs and updates a language toolchain; checks downloads, asks before editing shell files. Runs on Linux and macOS.
 - [period](https://github.com/puppetto/period): Mac cron scheduler with run logs, retries, and crontab imports that start paused. Runs on macOS.
 - [phig](https://github.com/phall1/phig): Read-only terminal Git browser for history and blame; cannot alter your repository.
-- [pnkt-tui](https://github.com/ocricci/pnkt-tui): Terminal client for self-hosted pnkt ticket boards; move tickets without a browser. **No licence.**
 - [pong](https://github.com/obviyus/pong): Pings AWS regions over HTTPS, showing a live latency table from your network. Runs on Linux and macOS. **No licence.**
 - [ptv_cli](https://github.com/thesammykins/ptv_cli): Offline trip planner for public transport in Victoria, Australia, with JSON output for scripts. Runs on Linux and macOS. **No licence.**
 - [reelterm](https://github.com/AksharP5/reelterm): Records terminal sessions as text events, re-rendered to video with themes chosen later. Runs on Linux, macOS, and Windows.
@@ -338,7 +333,6 @@ Command-line tools and terminal programs.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli): Terminal client for SheepIt render farm, submitting Blender files without a browser. Runs on macOS, Windows, and Linux.
 - [stackula](https://github.com/evalexpr/stackula): Builds interactive, zoomable flame graph SVGs from perf, DTrace or folded profiler output.
 - [sweep](https://github.com/iarmankhan/sweep): Finds build artifacts and large folders; moves caches aside, reversibly, with dry runs. Runs on Linux and macOS.
-- [tachote/bloodshot](https://github.com/tachote/bloodshot): Renders code snippets to PNG, WebP or SVG, marking lines and hiding secrets. Runs on Linux and macOS.
 - [thorn](https://github.com/anomalyco/thorn): Runs pinned command-line tools from immutable versioned directories, leaving PATH untouched. Runs on Linux and macOS. **No licence.** No tests.
 - [ttb59](https://github.com/nathabonfim59/ttb59): Early terminal workspace; shells survive closing and scripts or agents can drive them. Runs on Linux, macOS, and Windows.
 - [tyrannyme/clot](https://github.com/tyrannyme/clot): Clickable offline disk map by size and age; helps clear space without deleting. Runs on Linux, macOS, and Windows.
